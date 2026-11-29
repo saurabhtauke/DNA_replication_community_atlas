@@ -1,18 +1,138 @@
 {
   "meta": {
-    "generated_at": "2026-11-28",
-    "last_successful_check_date": "2026-11-28",
-    "window_start": "2026-05-22",
-    "window_end": "2026-11-28",
+    "generated_at": "2026-11-29",
+    "last_successful_check_date": "2026-11-29",
+    "window_start": "2026-05-23",
+    "window_end": "2026-11-29",
     "source": "OpenAlex API",
     "retrieval_mode": "live API; all numbered pages; no cached fallback",
     "inclusion_rule": "All indexed works coauthored by roster author IDs within the date window; no title/topic keyword exclusions",
     "researcher_count": 104,
-    "publication_count": 324,
+    "publication_count": 325,
     "failed_researchers": [],
     "status_method": "OpenAlex work type plus submittedVersion, acceptedVersion, and publishedVersion location metadata"
   },
   "updates": [
+    {
+      "publication_date": "2026-11-28",
+      "title": "Time-resolved single-cell analysis of liver fibrosis resolution reveals a recovery-associated hepatic stellate cell state with prominent intercellular signaling",
+      "status": "Preprint",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Katsuhiko Shirahige"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.64898/2026.11.25.769363",
+      "pmid": "",
+      "url": "https://doi.org/10.64898/2026.11.25.769363",
+      "openalex_id": "https://openalex.org/W7240540022",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-11-29T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7240540022"
+      ]
+    },
+    {
+      "publication_date": "2026-11-28",
+      "title": "Hall's Condition and the Sperner Property for the Permutohedron",
+      "status": "Preprint",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.24634856",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.24634856",
+      "openalex_id": "https://openalex.org/W7240563071",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-11-29T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7240563071"
+      ]
+    },
+    {
+      "publication_date": "2026-11-28",
+      "title": "Cycle Type Is an Inversion-Graph Invariant for Av(3421, 4312)",
+      "status": "Preprint",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.24618753",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.24618753",
+      "openalex_id": "https://openalex.org/W7240542800",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-11-29T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7240542800"
+      ]
+    },
+    {
+      "publication_date": "2026-11-28",
+      "title": "Backtracking in Graph Reflections and Maximal Inversion-Graph Classes",
+      "status": "Preprint",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.24637876",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.24637876",
+      "openalex_id": "https://openalex.org/W7240557772",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-11-29T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7240557772"
+      ]
+    },
     {
       "publication_date": "2026-11-27",
       "title": "Nuclear mechanical collapse of Purkinje neurons in Ataxia-telangiectasia.",
@@ -34,7 +154,7 @@
       "indexed_versions": [],
       "openalex_citations": 0,
       "created_date": "2026-11-28T00:00:00",
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Article"
@@ -53,7 +173,9 @@
         "Andrés Aguilera"
       ],
       "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
       "doi": "https://doi.org/10.1038/s41467-026-79364-1",
       "pmid": "",
       "url": "https://doi.org/10.1038/s41467-026-79364-1",
@@ -65,7 +187,7 @@
       ],
       "openalex_citations": 3,
       "created_date": "2024-09-22T00:00:00",
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -717,36 +839,6 @@
     },
     {
       "publication_date": "2026-11-11",
-      "title": "Human replisomes direct a dedicated leading-strand primase for fork restart",
-      "status": "Journal article",
-      "venue": "Nature",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Joseph T. P. Yeeles"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1038/s41586-026-11204-0",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/43015477",
-      "url": "https://doi.org/10.1038/s41586-026-11204-0",
-      "openalex_id": "https://openalex.org/W7225796399",
-      "open_access_status": "hybrid",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 2,
-      "created_date": "2026-11-12T00:00:00",
-      "updated_date": "2026-11-28T09:27:14.034486",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7225796399"
-      ]
-    },
-    {
-      "publication_date": "2026-11-11",
       "title": "The molecular basis of replication fork restart via repriming by PRIMPOL",
       "status": "Journal article",
       "venue": "Nature",
@@ -771,13 +863,43 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-11-12T00:00:00",
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
       ],
       "related_openalex_records": [
         "https://openalex.org/W7225832943"
+      ]
+    },
+    {
+      "publication_date": "2026-11-11",
+      "title": "Human replisomes direct a dedicated leading-strand primase for fork restart",
+      "status": "Journal article",
+      "venue": "Nature",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Joseph T. P. Yeeles"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1038/s41586-026-11204-0",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/43015477",
+      "url": "https://doi.org/10.1038/s41586-026-11204-0",
+      "openalex_id": "https://openalex.org/W7225796399",
+      "open_access_status": "hybrid",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 2,
+      "created_date": "2026-11-12T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7225796399"
       ]
     },
     {
@@ -925,7 +1047,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-11-05T00:00:00",
-      "updated_date": "2026-11-13T13:42:25.865203",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Peer Review"
@@ -1023,13 +1145,74 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-11-04T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Conference Abstract"
       ],
       "related_openalex_records": [
         "https://openalex.org/W7225154504"
+      ]
+    },
+    {
+      "publication_date": "2026-11-01",
+      "title": "The DUF2439/RADIF domain of ZGRF1 is a RAD51 interactor and facilitator",
+      "status": "Journal article",
+      "venue": "Cell Reports",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Thomas C. R. Miller"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1016/j.celrep.2026.118238",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42976007",
+      "url": "https://doi.org/10.1016/j.celrep.2026.118238",
+      "openalex_id": "https://openalex.org/W7225170663",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-11-04T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7225170663"
+      ]
+    },
+    {
+      "publication_date": "2026-11-01",
+      "title": "Oncohistone, H3K27M, driven hypertranscription creates a therapeutic opportunity in diffuse midline gliomas",
+      "status": "Conference Abstract",
+      "venue": "Neuro-Oncology",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Simon J. Boulton"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1093/neuonc/noag189.1007",
+      "pmid": "",
+      "url": "https://doi.org/10.1093/neuonc/noag189.1007",
+      "openalex_id": "https://openalex.org/W7226039931",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-11-14T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Conference Abstract"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7226039931"
       ]
     },
     {
@@ -1068,37 +1251,6 @@
     },
     {
       "publication_date": "2026-11-01",
-      "title": "The DUF2439/RADIF domain of ZGRF1 is a RAD51 interactor and facilitator",
-      "status": "Journal article",
-      "venue": "Cell Reports",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Thomas C. R. Miller"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1016/j.celrep.2026.118238",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42976007",
-      "url": "https://doi.org/10.1016/j.celrep.2026.118238",
-      "openalex_id": "https://openalex.org/W7225170663",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-11-04T00:00:00",
-      "updated_date": "2026-11-22T12:46:00.618207",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7225170663"
-      ]
-    },
-    {
-      "publication_date": "2026-11-01",
       "title": "Proteasomal control of anti-CRISPRs for the regulation of CRISPR-Cas9 activity using Cas9-ACROBAT",
       "status": "Journal article",
       "venue": "Cell Reports Methods",
@@ -1126,36 +1278,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W4396902625"
-      ]
-    },
-    {
-      "publication_date": "2026-11-01",
-      "title": "Oncohistone, H3K27M, driven hypertranscription creates a therapeutic opportunity in diffuse midline gliomas",
-      "status": "Journal article",
-      "venue": "Neuro-Oncology",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Simon J. Boulton"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1093/neuonc/noag189.1007",
-      "pmid": "",
-      "url": "https://doi.org/10.1093/neuonc/noag189.1007",
-      "openalex_id": "https://openalex.org/W7226039931",
-      "open_access_status": "green",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-11-14T00:00:00",
-      "updated_date": "2026-11-21T10:27:49.728292",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7226039931"
       ]
     },
     {
@@ -1241,7 +1363,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-10-30T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -1559,7 +1681,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-10-24T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -1618,7 +1740,7 @@
       ],
       "openalex_citations": 1,
       "created_date": "2026-10-22T00:00:00",
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -1838,7 +1960,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-10-21T00:00:00",
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -2413,6 +2535,37 @@
     },
     {
       "publication_date": "2026-10-06",
+      "title": "SLC25A28 is a synthetic lethal vulnerability in nucleotide excision repair-deficient cancers",
+      "status": "Preprint",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Daniel Durocher"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.64898/2026.10.05.756638",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42926615",
+      "url": "https://doi.org/10.64898/2026.10.05.756638",
+      "openalex_id": "https://openalex.org/W7220671839",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-10-07T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7220671839"
+      ]
+    },
+    {
+      "publication_date": "2026-10-06",
       "title": "A genome-scale adaptation map identifies the FANCM-RMI1/2 complex as an opposing modulator of cell fitness upon BRCA1 or BRCA2 loss",
       "status": "Journal article",
       "venue": "Molecular Cell",
@@ -2439,37 +2592,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7220704655"
-      ]
-    },
-    {
-      "publication_date": "2026-10-06",
-      "title": "SLC25A28 is a synthetic lethal vulnerability in nucleotide excision repair-deficient cancers",
-      "status": "Preprint",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Daniel Durocher"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.64898/2026.10.05.756638",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42926615",
-      "url": "https://doi.org/10.64898/2026.10.05.756638",
-      "openalex_id": "https://openalex.org/W7220671839",
-      "open_access_status": "green",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-10-07T00:00:00",
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7220671839"
       ]
     },
     {
@@ -2556,7 +2678,7 @@
       ],
       "openalex_citations": 1,
       "created_date": "2026-10-09T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -2687,7 +2809,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-10-01T00:00:00",
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Review"
@@ -2718,7 +2840,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-10-01T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -3130,7 +3252,7 @@
       ],
       "openalex_citations": 4,
       "created_date": "2026-09-24T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -3536,7 +3658,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-09-18T00:00:00",
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -3634,7 +3756,7 @@
       ],
       "openalex_citations": 1,
       "created_date": "2026-09-17T00:00:00",
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -4089,6 +4211,70 @@
     },
     {
       "publication_date": "2026-09-01",
+      "title": "The Role of Arp2/3 in End‐Resection During DNA Double‐Strand Break Repair",
+      "status": "Review",
+      "venue": "BioEssays",
+      "venue_type": "journal",
+      "network_researchers": [
+        "James E. Haber"
+      ],
+      "senior_or_last_network_researchers": [
+        "James E. Haber"
+      ],
+      "corresponding_network_researchers": [
+        "James E. Haber"
+      ],
+      "doi": "https://doi.org/10.1002/bies.70171",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42717650",
+      "url": "https://doi.org/10.1002/bies.70171",
+      "openalex_id": "https://openalex.org/W7212121670",
+      "open_access_status": "hybrid",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-09-11T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Review"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7212121670"
+      ]
+    },
+    {
+      "publication_date": "2026-09-01",
+      "title": "Overcoming Resistance to PARP Inhibitors in BRCA-Mutated Cell Lines Using a Rucaparib-Derived Auger-Emitting PARP1 Radioligand",
+      "status": "Conference Abstract",
+      "venue": "International Journal of Radiation Oncology*Biology*Physics",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Alessandro Vindigni"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1016/j.ijrobp.2026.06.1276",
+      "pmid": "",
+      "url": "https://doi.org/10.1016/j.ijrobp.2026.06.1276",
+      "openalex_id": "https://openalex.org/W7214362091",
+      "open_access_status": "closed",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-09-26T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Conference Abstract"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7214362091"
+      ]
+    },
+    {
+      "publication_date": "2026-09-01",
       "title": "Protein Biomarkers in Risk and Prognosis of Amyotrophic Lateral Sclerosis",
       "status": "Journal article",
       "venue": "European Journal of Neurology",
@@ -4115,36 +4301,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7208829264"
-      ]
-    },
-    {
-      "publication_date": "2026-09-01",
-      "title": "Overcoming Resistance to PARP Inhibitors in BRCA-Mutated Cell Lines Using a Rucaparib-Derived Auger-Emitting PARP1 Radioligand",
-      "status": "Journal article",
-      "venue": "International Journal of Radiation Oncology*Biology*Physics",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Alessandro Vindigni"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1016/j.ijrobp.2026.06.1276",
-      "pmid": "",
-      "url": "https://doi.org/10.1016/j.ijrobp.2026.06.1276",
-      "openalex_id": "https://openalex.org/W7214362091",
-      "open_access_status": "closed",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-09-26T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7214362091"
       ]
     },
     {
@@ -4238,40 +4394,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7160874817"
-      ]
-    },
-    {
-      "publication_date": "2026-09-01",
-      "title": "The Role of Arp2/3 in End‐Resection During DNA Double‐Strand Break Repair",
-      "status": "Review",
-      "venue": "BioEssays",
-      "venue_type": "journal",
-      "network_researchers": [
-        "James E. Haber"
-      ],
-      "senior_or_last_network_researchers": [
-        "James E. Haber"
-      ],
-      "corresponding_network_researchers": [
-        "James E. Haber"
-      ],
-      "doi": "https://doi.org/10.1002/bies.70171",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42717650",
-      "url": "https://doi.org/10.1002/bies.70171",
-      "openalex_id": "https://openalex.org/W7212121670",
-      "open_access_status": "hybrid",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-09-11T00:00:00",
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Review"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7212121670"
       ]
     },
     {
@@ -5618,7 +5740,7 @@
       ],
       "openalex_citations": 4,
       "created_date": "2024-10-31T00:00:00",
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -5690,6 +5812,38 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7202214792"
+      ]
+    },
+    {
+      "publication_date": "2026-08-10",
+      "title": "eLife Assessment: Pre-rRNA represses gene transcription in the XY body of male germ cells",
+      "status": "Peer Review",
+      "venue": "eLife",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Akira Shinohara"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Akira Shinohara"
+      ],
+      "doi": "https://doi.org/10.7554/elife.112193.1.sa0",
+      "pmid": "",
+      "url": "https://doi.org/10.7554/elife.112193.1.sa0",
+      "openalex_id": "https://openalex.org/W7202096132",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-08-10T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Peer Review"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7202096132"
       ]
     },
     {
@@ -5851,38 +6005,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7202085776"
-      ]
-    },
-    {
-      "publication_date": "2026-08-10",
-      "title": "eLife Assessment: Pre-rRNA represses gene transcription in the XY body of male germ cells",
-      "status": "Peer Review",
-      "venue": "eLife",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Akira Shinohara"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Akira Shinohara"
-      ],
-      "doi": "https://doi.org/10.7554/elife.112193.1.sa0",
-      "pmid": "",
-      "url": "https://doi.org/10.7554/elife.112193.1.sa0",
-      "openalex_id": "https://openalex.org/W7202096132",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-08-10T00:00:00",
-      "updated_date": "2026-11-17T12:49:18.490984",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Peer Review"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7202096132"
       ]
     },
     {
@@ -6113,7 +6235,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-08-05T00:00:00",
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Review"
@@ -6190,6 +6312,41 @@
     },
     {
       "publication_date": "2026-07-31",
+      "title": "MRE11 suppresses germline mutagenesis at meiotic double-strand breaks in mice",
+      "status": "Journal article",
+      "venue": "Genes & Development",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Maria Jasin"
+      ],
+      "senior_or_last_network_researchers": [
+        "Maria Jasin"
+      ],
+      "corresponding_network_researchers": [
+        "Maria Jasin"
+      ],
+      "doi": "https://doi.org/10.1101/gad.353693.126",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42538288",
+      "url": "https://doi.org/10.1101/gad.353693.126",
+      "openalex_id": "https://openalex.org/W7171949286",
+      "open_access_status": "hybrid",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-08-01T00:00:00",
+      "updated_date": "2026-11-29T10:15:13.290424",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7171949286"
+      ]
+    },
+    {
+      "publication_date": "2026-07-31",
       "title": "TRF2 couples muscle stem cell identity to regenerative repair",
       "status": "Journal article",
       "venue": "Science Advances",
@@ -6216,41 +6373,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7171929458"
-      ]
-    },
-    {
-      "publication_date": "2026-07-31",
-      "title": "MRE11 suppresses germline mutagenesis at meiotic double-strand breaks in mice",
-      "status": "Journal article",
-      "venue": "Genes & Development",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Maria Jasin"
-      ],
-      "senior_or_last_network_researchers": [
-        "Maria Jasin"
-      ],
-      "corresponding_network_researchers": [
-        "Maria Jasin"
-      ],
-      "doi": "https://doi.org/10.1101/gad.353693.126",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42538288",
-      "url": "https://doi.org/10.1101/gad.353693.126",
-      "openalex_id": "https://openalex.org/W7171949286",
-      "open_access_status": "hybrid",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-08-01T00:00:00",
-      "updated_date": "2026-11-21T10:27:49.728292",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7171949286"
       ]
     },
     {
@@ -7205,7 +7327,7 @@
       ],
       "openalex_citations": 6,
       "created_date": "2026-07-15T00:00:00",
-      "updated_date": "2026-11-27T09:11:17.138145",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -7863,7 +7985,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-11-12T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -8479,7 +8601,7 @@
       ],
       "openalex_citations": 1,
       "created_date": "2026-05-13T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -8885,7 +9007,7 @@
       ],
       "openalex_citations": 5,
       "created_date": "2026-06-18T00:00:00",
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-11-29T10:15:13.290424",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -10123,97 +10245,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7162430427"
-      ]
-    },
-    {
-      "publication_date": "2026-05-22",
-      "title": "Integrative systems biology identifies SIRT1 as a senescence-related theranostic target in atherosclerosis and poliumoside as a natural activator",
-      "status": "Journal article",
-      "venue": "Frontiers in Pharmacology",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Huilin Li"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.3389/fphar.2026.1805938",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42256401",
-      "url": "https://doi.org/10.3389/fphar.2026.1805938",
-      "openalex_id": "https://openalex.org/W7162084292",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 1,
-      "created_date": "2026-05-23T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7162084292"
-      ]
-    },
-    {
-      "publication_date": "2026-05-22",
-      "title": "A glycan-based adjuvant expands the breadth and duration of protection of mRNA-based vaccines",
-      "status": "Journal article",
-      "venue": "Nature Immunology",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Stephen J. Elledge"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1038/s41590-026-02517-3",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42174265",
-      "url": "https://doi.org/10.1038/s41590-026-02517-3",
-      "openalex_id": "https://openalex.org/W7162105804",
-      "open_access_status": "hybrid",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 3,
-      "created_date": "2026-05-23T00:00:00",
-      "updated_date": "2026-11-26T09:34:50.682384",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7162105804"
-      ]
-    },
-    {
-      "publication_date": "2026-05-22",
-      "title": "Spatial and genetic constraints govern transcription–translation coupling and mRNA degradation in bacteria",
-      "status": "Journal article",
-      "venue": "Nature Microbiology",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Shixin Liu"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1038/s41564-026-02374-8",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42174289",
-      "url": "https://doi.org/10.1038/s41564-026-02374-8",
-      "openalex_id": "https://openalex.org/W7162107688",
-      "open_access_status": "hybrid",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 10,
-      "created_date": "2026-05-23T00:00:00",
-      "updated_date": "2026-11-23T12:01:36.302904",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7162107688"
       ]
     }
   ]
