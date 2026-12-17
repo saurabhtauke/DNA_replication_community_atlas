@@ -1,18 +1,48 @@
 {
   "meta": {
-    "generated_at": "2026-12-16",
-    "last_successful_check_date": "2026-12-16",
-    "window_start": "2026-06-09",
-    "window_end": "2026-12-16",
+    "generated_at": "2026-12-17",
+    "last_successful_check_date": "2026-12-17",
+    "window_start": "2026-06-10",
+    "window_end": "2026-12-17",
     "source": "OpenAlex API",
     "retrieval_mode": "live API; all numbered pages; no cached fallback",
     "inclusion_rule": "All indexed works coauthored by roster author IDs within the date window; no title/topic keyword exclusions",
     "researcher_count": 104,
-    "publication_count": 342,
+    "publication_count": 344,
     "failed_researchers": [],
     "status_method": "OpenAlex work type plus submittedVersion, acceptedVersion, and publishedVersion location metadata"
   },
   "updates": [
+    {
+      "publication_date": "2026-12-16",
+      "title": "A gap above one third in the balance constants of finite posets",
+      "status": "Preprint",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.25307967",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25307967",
+      "openalex_id": "https://openalex.org/W7252554915",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-12-17T00:00:00",
+      "updated_date": "2026-12-17T07:06:39.104651",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7252554915"
+      ]
+    },
     {
       "publication_date": "2026-12-15",
       "title": "Size-Dependent Regulation of the cdc25 Promoter",
@@ -34,7 +64,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-12-16T00:00:00",
-      "updated_date": "2026-12-16T07:09:27.436939",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -66,13 +96,43 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-12-16T00:00:00",
-      "updated_date": "2026-12-16T07:09:27.436939",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Review"
       ],
       "related_openalex_records": [
         "https://openalex.org/W7252484368"
+      ]
+    },
+    {
+      "publication_date": "2026-12-11",
+      "title": "Direct binding of SLX4-XPF and SNM1A to FANCI promotes DNA interstrand crosslink repair",
+      "status": "Preprint",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Puck Knipscheer"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.64898/2026.12.09.772667",
+      "pmid": "",
+      "url": "https://doi.org/10.64898/2026.12.09.772667",
+      "openalex_id": "https://openalex.org/W7250410893",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-12T00:00:00",
+      "updated_date": "2026-12-17T07:06:39.104651",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7250410893"
       ]
     },
     {
@@ -139,36 +199,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7250370656"
-      ]
-    },
-    {
-      "publication_date": "2026-12-11",
-      "title": "Direct binding of SLX4-XPF and SNM1A to FANCI promotes DNA interstrand crosslink repair",
-      "status": "Preprint",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Puck Knipscheer"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.64898/2026.12.09.772667",
-      "pmid": "",
-      "url": "https://doi.org/10.64898/2026.12.09.772667",
-      "openalex_id": "https://openalex.org/W7250410893",
-      "open_access_status": "green",
-      "indexed_versions": [
-        "submittedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-12-12T00:00:00",
-      "updated_date": "2026-12-13T07:27:06.082647",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7250410893"
       ]
     },
     {
@@ -538,7 +568,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-12-16T00:00:00",
-      "updated_date": "2026-12-16T07:09:27.436939",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -607,6 +637,36 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7234508020"
+      ]
+    },
+    {
+      "publication_date": "2026-12-01",
+      "title": "TME-activatable hypocrellin B-cisplatin nanocomplex for convergent mitochondrial apoptosis via GPR37/ERK priming and γ-H2AX amplification in LUAD",
+      "status": "Journal article",
+      "venue": "Chemical Engineering Journal",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Huilin Li"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1016/j.cej.2026.185332",
+      "pmid": "",
+      "url": "https://doi.org/10.1016/j.cej.2026.185332",
+      "openalex_id": "https://openalex.org/W7252563703",
+      "open_access_status": "hybrid",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-17T00:00:00",
+      "updated_date": "2026-12-17T07:06:39.104651",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7252563703"
       ]
     },
     {
@@ -1739,7 +1799,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-11-17T00:00:00",
-      "updated_date": "2026-12-13T07:27:06.082647",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -1804,7 +1864,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-11-13T00:00:00",
-      "updated_date": "2026-12-15T07:48:57.085620",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -1869,7 +1929,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-11-12T00:00:00",
-      "updated_date": "2026-12-09T08:50:49.936800",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -2459,7 +2519,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-10-29T00:00:00",
-      "updated_date": "2026-12-16T07:09:27.436939",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -2786,6 +2846,38 @@
     },
     {
       "publication_date": "2026-10-22",
+      "title": "RIF1 coordinates the stepwise post-replicative H3K9me3 recovery",
+      "status": "Journal article",
+      "venue": "Cell Reports",
+      "venue_type": "journal",
+      "network_researchers": [
+        "David M. Gilbert"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1016/j.celrep.2026.118191",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42911810",
+      "url": "https://doi.org/10.1016/j.celrep.2026.118191",
+      "openalex_id": "https://openalex.org/W7223175607",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "acceptedVersion",
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 1,
+      "created_date": "2026-10-22T00:00:00",
+      "updated_date": "2026-12-17T07:06:39.104651",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7223175607"
+      ]
+    },
+    {
+      "publication_date": "2026-10-22",
       "title": "The rapid delivery of RNase H variants reveals distinct classes of RNA:DNA hybrids",
       "status": "Journal article",
       "venue": "The EMBO Journal",
@@ -2876,37 +2968,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7223203546"
-      ]
-    },
-    {
-      "publication_date": "2026-10-22",
-      "title": "RIF1 coordinates the stepwise post-replicative H3K9me3 recovery",
-      "status": "Journal article",
-      "venue": "Cell Reports",
-      "venue_type": "journal",
-      "network_researchers": [
-        "David M. Gilbert"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1016/j.celrep.2026.118191",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42911810",
-      "url": "https://doi.org/10.1016/j.celrep.2026.118191",
-      "openalex_id": "https://openalex.org/W7223175607",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 1,
-      "created_date": "2026-10-22T00:00:00",
-      "updated_date": "2026-12-13T07:27:06.082647",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7223175607"
       ]
     },
     {
@@ -3027,7 +3088,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-10-21T00:00:00",
-      "updated_date": "2026-12-13T07:27:06.082647",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -3093,7 +3154,7 @@
       ],
       "openalex_citations": 1,
       "created_date": "2026-10-20T00:00:00",
-      "updated_date": "2026-12-16T07:09:27.436939",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -4100,7 +4161,7 @@
       ],
       "openalex_citations": 1,
       "created_date": "2026-09-26T00:00:00",
-      "updated_date": "2026-12-11T08:11:17.765722",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -4258,7 +4319,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-09-25T00:00:00",
-      "updated_date": "2026-12-16T07:09:27.436939",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -4918,7 +4979,7 @@
       ],
       "openalex_citations": 1,
       "created_date": "2026-09-17T00:00:00",
-      "updated_date": "2026-12-16T07:09:27.436939",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -5265,7 +5326,7 @@
       ],
       "openalex_citations": 1,
       "created_date": "2026-09-03T00:00:00",
-      "updated_date": "2026-12-12T07:42:16.572039",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -5929,7 +5990,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-08-26T00:00:00",
-      "updated_date": "2026-12-14T07:07:11.269271",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Retraction"
@@ -7836,6 +7897,39 @@
     },
     {
       "publication_date": "2026-07-23",
+      "title": "Mechanisms of MCM2–7 helicase activation and initial DNA melting at near base-pair resolution",
+      "status": "Journal article",
+      "venue": "Nature Communications",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Christian Speck"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Christian Speck"
+      ],
+      "doi": "https://doi.org/10.1038/s41467-026-75695-1",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42642389",
+      "url": "https://doi.org/10.1038/s41467-026-75695-1",
+      "openalex_id": "https://openalex.org/W7170131576",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 3,
+      "created_date": "2026-07-24T00:00:00",
+      "updated_date": "2026-12-17T07:06:39.104651",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7170131576"
+      ]
+    },
+    {
+      "publication_date": "2026-07-23",
       "title": "RAD54L coordinates the nucleolar DNA damage response to maintain rDNA stability",
       "status": "Journal article",
       "venue": "The EMBO Journal",
@@ -7898,39 +7992,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7170133879"
-      ]
-    },
-    {
-      "publication_date": "2026-07-23",
-      "title": "Mechanisms of MCM2–7 helicase activation and initial DNA melting at near base-pair resolution",
-      "status": "Journal article",
-      "venue": "Nature Communications",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Christian Speck"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Christian Speck"
-      ],
-      "doi": "https://doi.org/10.1038/s41467-026-75695-1",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42642389",
-      "url": "https://doi.org/10.1038/s41467-026-75695-1",
-      "openalex_id": "https://openalex.org/W7170131576",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 3,
-      "created_date": "2026-07-24T00:00:00",
-      "updated_date": "2026-12-11T08:11:17.765722",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7170131576"
       ]
     },
     {
@@ -8764,7 +8825,7 @@
       ],
       "openalex_citations": 9,
       "created_date": "2026-07-10T00:00:00",
-      "updated_date": "2026-12-13T07:27:06.082647",
+      "updated_date": "2026-12-17T07:06:39.104651",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -10290,6 +10351,37 @@
     },
     {
       "publication_date": "2026-06-16",
+      "title": "Ligand binding represses bacterial histidine kinase activity by inhibiting its dimerization",
+      "status": "Journal article",
+      "venue": "FEBS Journal",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Huilin Li"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1111/febs.70621",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42304656",
+      "url": "https://doi.org/10.1111/febs.70621",
+      "openalex_id": "https://openalex.org/W7165004408",
+      "open_access_status": "hybrid",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 3,
+      "created_date": "2026-06-18T00:00:00",
+      "updated_date": "2026-12-17T07:06:39.104651",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7165004408"
+      ]
+    },
+    {
+      "publication_date": "2026-06-16",
       "title": "Direct visualisation of post-replication gap formation at the bacterial RRS",
       "status": "Preprint",
       "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
@@ -10380,37 +10472,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7164912590"
-      ]
-    },
-    {
-      "publication_date": "2026-06-16",
-      "title": "Ligand binding represses bacterial histidine kinase activity by inhibiting its dimerization",
-      "status": "Journal article",
-      "venue": "FEBS Journal",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Huilin Li"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1111/febs.70621",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42304656",
-      "url": "https://doi.org/10.1111/febs.70621",
-      "openalex_id": "https://openalex.org/W7165004408",
-      "open_access_status": "hybrid",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 3,
-      "created_date": "2026-06-18T00:00:00",
-      "updated_date": "2026-12-09T08:50:49.936800",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7165004408"
       ]
     },
     {
