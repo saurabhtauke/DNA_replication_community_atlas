@@ -1,18 +1,112 @@
 {
   "meta": {
-    "generated_at": "2026-12-26",
-    "last_successful_check_date": "2026-12-26",
-    "window_start": "2026-06-19",
-    "window_end": "2026-12-26",
+    "generated_at": "2026-12-27",
+    "last_successful_check_date": "2026-12-27",
+    "window_start": "2026-06-20",
+    "window_end": "2026-12-27",
     "source": "OpenAlex API",
     "retrieval_mode": "live API; all numbered pages; no cached fallback",
     "inclusion_rule": "All indexed works coauthored by roster author IDs within the date window; no title/topic keyword exclusions",
     "researcher_count": 104,
-    "publication_count": 351,
+    "publication_count": 355,
     "failed_researchers": [],
     "status_method": "OpenAlex work type plus submittedVersion, acceptedVersion, and publishedVersion location metadata"
   },
   "updates": [
+    {
+      "publication_date": "2026-12-26",
+      "title": "Image size of monotone subidentity maps on increasing domains",
+      "status": "Preprint",
+      "venue": "Hexagon",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.25646308",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25646308",
+      "openalex_id": "https://openalex.org/W7254781910",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-27T00:00:00",
+      "updated_date": "2026-12-27T07:03:48.950111",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7254781910"
+      ]
+    },
+    {
+      "publication_date": "2026-12-26",
+      "title": "Frankl's conjecture at cube density 5/48 and with bounded numbers of generators",
+      "status": "Preprint",
+      "venue": "Hexagon",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.25646296",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25646296",
+      "openalex_id": "https://openalex.org/W7254780971",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-27T00:00:00",
+      "updated_date": "2026-12-27T07:03:48.950111",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7254780971"
+      ]
+    },
+    {
+      "publication_date": "2026-12-26",
+      "title": "A counterexample to Matayoshi's conjecture on the outer fringe",
+      "status": "Preprint",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.25649028",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25649028",
+      "openalex_id": "https://openalex.org/W7254807982",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-12-27T00:00:00",
+      "updated_date": "2026-12-27T07:03:48.950111",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7254807982"
+      ]
+    },
     {
       "publication_date": "2026-12-23",
       "title": "pombe_replication: analysis and figure scripts for single-molecule mapping of replication dynamics in fission yeast",
@@ -45,6 +139,70 @@
     },
     {
       "publication_date": "2026-12-22",
+      "title": "The expected interior of a uniform random set in a union-closed family",
+      "status": "Preprint",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.25533510",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25533510",
+      "openalex_id": "https://openalex.org/W7253978397",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 1,
+      "created_date": "2026-12-23T00:00:00",
+      "updated_date": "2026-12-27T07:03:48.950111",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7253978397"
+      ]
+    },
+    {
+      "publication_date": "2026-12-22",
+      "title": "Adapt to survive: How DNA replication adjusts to navigate development, tissue demands and oncogenesis",
+      "status": "Journal article",
+      "venue": "DNA repair",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Massimo Lopes"
+      ],
+      "senior_or_last_network_researchers": [
+        "Massimo Lopes"
+      ],
+      "corresponding_network_researchers": [
+        "Massimo Lopes"
+      ],
+      "doi": "https://doi.org/10.1016/j.dnarep.2026.103988",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/43241707",
+      "url": "https://doi.org/10.1016/j.dnarep.2026.103988",
+      "openalex_id": "https://openalex.org/W7253966543",
+      "open_access_status": "closed",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-23T00:00:00",
+      "updated_date": "2026-12-27T07:03:48.950111",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7253966543"
+      ]
+    },
+    {
+      "publication_date": "2026-12-22",
       "title": "PAF15 regulates the dynamics of PCNA on the DNA",
       "status": "Journal article",
       "venue": "Protein Science",
@@ -72,70 +230,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W4416337480"
-      ]
-    },
-    {
-      "publication_date": "2026-12-22",
-      "title": "Adapt to survive: How DNA replication adjusts to navigate development, tissue demands and oncogenesis",
-      "status": "Journal article",
-      "venue": "DNA repair",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Massimo Lopes"
-      ],
-      "senior_or_last_network_researchers": [
-        "Massimo Lopes"
-      ],
-      "corresponding_network_researchers": [
-        "Massimo Lopes"
-      ],
-      "doi": "https://doi.org/10.1016/j.dnarep.2026.103988",
-      "pmid": "",
-      "url": "https://doi.org/10.1016/j.dnarep.2026.103988",
-      "openalex_id": "https://openalex.org/W7253966543",
-      "open_access_status": "closed",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-12-23T00:00:00",
-      "updated_date": "2026-12-26T06:59:12.361373",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7253966543"
-      ]
-    },
-    {
-      "publication_date": "2026-12-22",
-      "title": "The expected interior of a uniform random set in a union-closed family",
-      "status": "Preprint",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "doi": "https://doi.org/10.5281/zenodo.25533510",
-      "pmid": "",
-      "url": "https://doi.org/10.5281/zenodo.25533510",
-      "openalex_id": "https://openalex.org/W7253978397",
-      "open_access_status": "green",
-      "indexed_versions": [],
-      "openalex_citations": 0,
-      "created_date": "2026-12-23T00:00:00",
-      "updated_date": "2026-12-25T07:10:31.123549",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7253978397"
       ]
     },
     {
@@ -756,9 +850,9 @@
       "indexed_versions": [
         "submittedVersion"
       ],
-      "openalex_citations": 5,
+      "openalex_citations": 6,
       "created_date": "2026-12-17T00:00:00",
-      "updated_date": "2026-12-23T07:11:59.697180",
+      "updated_date": "2026-12-27T07:03:48.950111",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -2656,6 +2750,36 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7225999960"
+      ]
+    },
+    {
+      "publication_date": "2026-11-12",
+      "title": "Optical-tweezers data, analysis and plotting scripts for the manuscript \"TRF2 mediates force-resistant bridging of distal telomeric DNA repeats\".",
+      "status": "Dataset",
+      "venue": "ORDA - The University of Sheffield Research Data Catalogue and Repository",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Simon J. Boulton"
+      ],
+      "senior_or_last_network_researchers": [
+        "Simon J. Boulton"
+      ],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.15131/shef.data.34975381",
+      "pmid": "",
+      "url": "https://doi.org/10.15131/shef.data.34975381",
+      "openalex_id": "https://openalex.org/W7225888583",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-11-13T00:00:00",
+      "updated_date": "2026-12-27T07:03:48.950111",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Dataset"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7225888583"
       ]
     },
     {
@@ -4868,6 +4992,37 @@
     },
     {
       "publication_date": "2026-09-28",
+      "title": "Germline homologous recombination deficiency influences TP53-mutant clonal hematopoiesis fitness during platinum and PARP inhibitor treatment",
+      "status": "Journal article",
+      "venue": "Nature Genetics",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Alessandro Vindigni"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1038/s41588-026-02752-2",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42806144",
+      "url": "https://doi.org/10.1038/s41588-026-02752-2",
+      "openalex_id": "https://openalex.org/W7214621868",
+      "open_access_status": "hybrid",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 1,
+      "created_date": "2026-09-29T00:00:00",
+      "updated_date": "2026-12-27T07:03:48.950111",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7214621868"
+      ]
+    },
+    {
+      "publication_date": "2026-09-28",
       "title": "MCM10 and SLD-2/RECQL4 jointly activate the CMG helicase during metazoan DNA replication initiation",
       "status": "Journal article",
       "venue": "The EMBO Journal",
@@ -4895,37 +5050,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7214641264"
-      ]
-    },
-    {
-      "publication_date": "2026-09-28",
-      "title": "Germline homologous recombination deficiency influences TP53-mutant clonal hematopoiesis fitness during platinum and PARP inhibitor treatment",
-      "status": "Journal article",
-      "venue": "Nature Genetics",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Alessandro Vindigni"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1038/s41588-026-02752-2",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42806144",
-      "url": "https://doi.org/10.1038/s41588-026-02752-2",
-      "openalex_id": "https://openalex.org/W7214621868",
-      "open_access_status": "hybrid",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 1,
-      "created_date": "2026-09-29T00:00:00",
-      "updated_date": "2026-12-09T08:50:49.936800",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7214621868"
       ]
     },
     {
@@ -5297,6 +5421,67 @@
     },
     {
       "publication_date": "2026-09-22",
+      "title": "Targeting Polθ Helicase with RP-3467: Preclinical Validation and Clinical Response in a g BRCA1 ovarian cancer patient with an acquired PARPi resistance mutation in TP53BP1",
+      "status": "Preprint",
+      "venue": "eLife",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Agnel Sfeir"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.7554/elife.112990",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42818163",
+      "url": "https://doi.org/10.7554/elife.112990",
+      "openalex_id": "https://openalex.org/W7214044847",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 1,
+      "created_date": "2026-09-23T00:00:00",
+      "updated_date": "2026-12-27T07:03:48.950111",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7214044847"
+      ]
+    },
+    {
+      "publication_date": "2026-09-22",
+      "title": "Proton FLASH radiotherapy enhances control of triple-negative breast cancer through STING–IRF3 and CD8+ T-cell immunity",
+      "status": "Preprint",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Roger A. Greenberg"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.64898/2026.09.19.751623",
+      "pmid": "",
+      "url": "https://doi.org/10.64898/2026.09.19.751623",
+      "openalex_id": "https://openalex.org/W7214003514",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-09-23T00:00:00",
+      "updated_date": "2026-12-27T07:03:48.950111",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7214003514"
+      ]
+    },
+    {
+      "publication_date": "2026-09-22",
       "title": "Replication stress in cancer: origins, consequences and therapeutic opportunities",
       "status": "Review",
       "venue": "Nature reviews. Cancer",
@@ -5366,37 +5551,6 @@
     },
     {
       "publication_date": "2026-09-22",
-      "title": "Targeting Polθ Helicase with RP-3467: Preclinical Validation and Clinical Response in a g BRCA1 ovarian cancer patient with an acquired PARPi resistance mutation in TP53BP1",
-      "status": "Preprint",
-      "venue": "eLife",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Agnel Sfeir"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.7554/elife.112990",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42818163",
-      "url": "https://doi.org/10.7554/elife.112990",
-      "openalex_id": "https://openalex.org/W7214044847",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 1,
-      "created_date": "2026-09-23T00:00:00",
-      "updated_date": "2026-12-19T07:32:56.254426",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7214044847"
-      ]
-    },
-    {
-      "publication_date": "2026-09-22",
       "title": "Patient-derived separation-of-function mutations reveal specific role for BRCA1 coiled coil domain in genome stability",
       "status": "Journal article",
       "venue": "Nature Communications",
@@ -5424,36 +5578,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7214004310"
-      ]
-    },
-    {
-      "publication_date": "2026-09-22",
-      "title": "Proton FLASH radiotherapy enhances control of triple-negative breast cancer through STING–IRF3 and CD8+ T-cell immunity",
-      "status": "Preprint",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Roger A. Greenberg"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.64898/2026.09.19.751623",
-      "pmid": "",
-      "url": "https://doi.org/10.64898/2026.09.19.751623",
-      "openalex_id": "https://openalex.org/W7214003514",
-      "open_access_status": "green",
-      "indexed_versions": [
-        "submittedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-09-23T00:00:00",
-      "updated_date": "2026-12-08T11:01:30.141942",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7214003514"
       ]
     },
     {
@@ -7594,6 +7718,36 @@
     },
     {
       "publication_date": "2026-08-17",
+      "title": "AFM data, analysis configuration and plotting files for manuscript \"TRF2 mediates force-resistant bridging of distal telomeric DNA repeats\"",
+      "status": "Dataset",
+      "venue": "ORDA - The University of Sheffield Research Data Catalogue and Repository",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Simon J. Boulton"
+      ],
+      "senior_or_last_network_researchers": [
+        "Simon J. Boulton"
+      ],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.15131/shef.data.33269223",
+      "pmid": "",
+      "url": "https://doi.org/10.15131/shef.data.33269223",
+      "openalex_id": "https://openalex.org/W7203612742",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-08-18T00:00:00",
+      "updated_date": "2026-12-27T07:03:48.950111",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Dataset"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7203612742"
+      ]
+    },
+    {
+      "publication_date": "2026-08-17",
       "title": "Legionella effector RavH is a tandem WH2-like domain–containing PI(3)P-dependent actin nucleator",
       "status": "Journal article",
       "venue": "Life Science Alliance",
@@ -8612,7 +8766,7 @@
       ],
       "openalex_citations": 1,
       "created_date": "2026-07-30T00:00:00",
-      "updated_date": "2026-12-22T07:20:16.147310",
+      "updated_date": "2026-12-27T07:03:48.950111",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -11018,37 +11172,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7165475366"
-      ]
-    },
-    {
-      "publication_date": "2026-06-19",
-      "title": "Increased soil-plant system N retention in a warming climate through chemical niche partitioning between plants and microorganisms in an alpine meadow on the Tibetan Plateau",
-      "status": "Journal article",
-      "venue": "Biology and Fertility of Soils",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Xingzhi Xu"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1007/s00374-026-02029-0",
-      "pmid": "",
-      "url": "https://doi.org/10.1007/s00374-026-02029-0",
-      "openalex_id": "https://openalex.org/W7165183449",
-      "open_access_status": "green",
-      "indexed_versions": [
-        "acceptedVersion",
-        "publishedVersion"
-      ],
-      "openalex_citations": 1,
-      "created_date": "2026-06-19T00:00:00",
-      "updated_date": "2026-12-24T06:58:32.768515",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7165183449"
       ]
     }
   ]
