@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-27",
-    "last_successful_check_date": "2026-12-27",
-    "window_start": "2026-06-20",
-    "window_end": "2026-12-27",
+    "generated_at": "2026-12-28",
+    "last_successful_check_date": "2026-12-28",
+    "window_start": "2026-06-21",
+    "window_end": "2026-12-28",
     "source": "OpenAlex API",
     "retrieval_mode": "live API; all numbered pages; no cached fallback",
     "inclusion_rule": "All indexed works coauthored by roster author IDs within the date window; no title/topic keyword exclusions",
@@ -36,7 +36,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-12-27T00:00:00",
-      "updated_date": "2026-12-27T07:03:48.950111",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -68,7 +68,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-12-27T00:00:00",
-      "updated_date": "2026-12-27T07:03:48.950111",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -81,7 +81,7 @@
       "publication_date": "2026-12-26",
       "title": "A counterexample to Matayoshi's conjecture on the outer fringe",
       "status": "Preprint",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue": "Hexagon",
       "venue_type": "repository",
       "network_researchers": [
         "Andrés Aguilera"
@@ -95,10 +95,12 @@
       "url": "https://doi.org/10.5281/zenodo.25649028",
       "openalex_id": "https://openalex.org/W7254807982",
       "open_access_status": "green",
-      "indexed_versions": [],
+      "indexed_versions": [
+        "submittedVersion"
+      ],
       "openalex_citations": 0,
       "created_date": "2026-12-27T00:00:00",
-      "updated_date": "2026-12-27T07:03:48.950111",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -158,13 +160,103 @@
       "indexed_versions": [],
       "openalex_citations": 1,
       "created_date": "2026-12-23T00:00:00",
-      "updated_date": "2026-12-27T07:03:48.950111",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
       ],
       "related_openalex_records": [
         "https://openalex.org/W7253978397"
+      ]
+    },
+    {
+      "publication_date": "2026-12-22",
+      "title": "From Frankl's conjecture to strict majorities and weighted rigidity",
+      "status": "Preprint",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.25533531",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25533531",
+      "openalex_id": "https://openalex.org/W7253986140",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-12-23T00:00:00",
+      "updated_date": "2026-12-28T06:48:21.621702",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7253986140"
+      ]
+    },
+    {
+      "publication_date": "2026-12-22",
+      "title": "Bounded deletion and size tails in union-closed families",
+      "status": "Preprint",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.25533414",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25533414",
+      "openalex_id": "https://openalex.org/W7253968634",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-12-23T00:00:00",
+      "updated_date": "2026-12-28T06:48:21.621702",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7253968634"
+      ]
+    },
+    {
+      "publication_date": "2026-12-22",
+      "title": "Biased sampling and products of frequencies in intersection-closed families",
+      "status": "Preprint",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.25533524",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25533524",
+      "openalex_id": "https://openalex.org/W7254011611",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-12-23T00:00:00",
+      "updated_date": "2026-12-28T06:48:21.621702",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7254011611"
       ]
     },
     {
@@ -230,96 +322,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W4416337480"
-      ]
-    },
-    {
-      "publication_date": "2026-12-22",
-      "title": "From Frankl's conjecture to strict majorities and weighted rigidity",
-      "status": "Preprint",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "doi": "https://doi.org/10.5281/zenodo.25533531",
-      "pmid": "",
-      "url": "https://doi.org/10.5281/zenodo.25533531",
-      "openalex_id": "https://openalex.org/W7253986140",
-      "open_access_status": "green",
-      "indexed_versions": [],
-      "openalex_citations": 0,
-      "created_date": "2026-12-23T00:00:00",
-      "updated_date": "2026-12-25T07:10:31.123549",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7253986140"
-      ]
-    },
-    {
-      "publication_date": "2026-12-22",
-      "title": "Bounded deletion and size tails in union-closed families",
-      "status": "Preprint",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "doi": "https://doi.org/10.5281/zenodo.25533414",
-      "pmid": "",
-      "url": "https://doi.org/10.5281/zenodo.25533414",
-      "openalex_id": "https://openalex.org/W7253968634",
-      "open_access_status": "green",
-      "indexed_versions": [],
-      "openalex_citations": 0,
-      "created_date": "2026-12-23T00:00:00",
-      "updated_date": "2026-12-25T07:10:31.123549",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7253968634"
-      ]
-    },
-    {
-      "publication_date": "2026-12-22",
-      "title": "Biased sampling and products of frequencies in intersection-closed families",
-      "status": "Preprint",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "doi": "https://doi.org/10.5281/zenodo.25533524",
-      "pmid": "",
-      "url": "https://doi.org/10.5281/zenodo.25533524",
-      "openalex_id": "https://openalex.org/W7254011611",
-      "open_access_status": "green",
-      "indexed_versions": [],
-      "openalex_citations": 0,
-      "created_date": "2026-12-23T00:00:00",
-      "updated_date": "2026-12-24T06:58:32.768515",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7254011611"
       ]
     },
     {
@@ -850,9 +852,9 @@
       "indexed_versions": [
         "submittedVersion"
       ],
-      "openalex_citations": 6,
+      "openalex_citations": 7,
       "created_date": "2026-12-17T00:00:00",
-      "updated_date": "2026-12-27T07:03:48.950111",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -1209,39 +1211,9 @@
     },
     {
       "publication_date": "2026-12-05",
-      "title": "ssDNA hand-off from RPA to Polθ drives DNA double-strand break repair",
-      "status": "Dataset",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Johannes C. Walter"
-      ],
-      "senior_or_last_network_researchers": [
-        "Johannes C. Walter"
-      ],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.5281/zenodo.24756062",
-      "pmid": "",
-      "url": "https://doi.org/10.5281/zenodo.24756062",
-      "openalex_id": "https://openalex.org/W7253865123",
-      "open_access_status": "green",
-      "indexed_versions": [],
-      "openalex_citations": 0,
-      "created_date": "2026-12-22T00:00:00",
-      "updated_date": "2026-12-25T07:10:31.123549",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Dataset"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7253865123"
-      ]
-    },
-    {
-      "publication_date": "2026-12-05",
       "title": "Insertion slots and couplings for linear extensions",
       "status": "Preprint",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue": "Hexagon",
       "venue_type": "repository",
       "network_researchers": [
         "Andrés Aguilera"
@@ -1255,10 +1227,12 @@
       "url": "https://doi.org/10.5281/zenodo.24853021",
       "openalex_id": "https://openalex.org/W7243244939",
       "open_access_status": "green",
-      "indexed_versions": [],
+      "indexed_versions": [
+        "submittedVersion"
+      ],
       "openalex_citations": 0,
       "created_date": "2026-12-06T00:00:00",
-      "updated_date": "2026-12-19T07:32:56.254426",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -1288,7 +1262,7 @@
       "indexed_versions": [],
       "openalex_citations": 1,
       "created_date": "2026-12-06T00:00:00",
-      "updated_date": "2026-12-19T07:32:56.254426",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -1318,13 +1292,43 @@
       "indexed_versions": [],
       "openalex_citations": 1,
       "created_date": "2026-12-06T00:00:00",
-      "updated_date": "2026-12-19T07:32:56.254426",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
       ],
       "related_openalex_records": [
         "https://openalex.org/W7244273686"
+      ]
+    },
+    {
+      "publication_date": "2026-12-05",
+      "title": "ssDNA hand-off from RPA to Polθ drives DNA double-strand break repair",
+      "status": "Dataset",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Johannes C. Walter"
+      ],
+      "senior_or_last_network_researchers": [
+        "Johannes C. Walter"
+      ],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.5281/zenodo.24756062",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.24756062",
+      "openalex_id": "https://openalex.org/W7253865123",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-12-22T00:00:00",
+      "updated_date": "2026-12-25T07:10:31.123549",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Dataset"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7253865123"
       ]
     },
     {
@@ -1394,6 +1398,38 @@
     },
     {
       "publication_date": "2026-12-03",
+      "title": "Hall matchings and the Sperner property in finite Coxeter complexes",
+      "status": "Preprint",
+      "venue": "Hexagon",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.24768798",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.24768798",
+      "openalex_id": "https://openalex.org/W7242417921",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-04T00:00:00",
+      "updated_date": "2026-12-28T06:48:21.621702",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7242417921"
+      ]
+    },
+    {
+      "publication_date": "2026-12-03",
       "title": "VCP/p97 as a multifaceted regulator of genome stability: Mechanisms and disease implications",
       "status": "Journal article",
       "venue": "Ageing and Cancer Research & Treatment",
@@ -1425,36 +1461,6 @@
       ]
     },
     {
-      "publication_date": "2026-12-03",
-      "title": "Hall matchings and the Sperner property in finite Coxeter complexes",
-      "status": "Preprint",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "doi": "https://doi.org/10.5281/zenodo.24768798",
-      "pmid": "",
-      "url": "https://doi.org/10.5281/zenodo.24768798",
-      "openalex_id": "https://openalex.org/W7242417921",
-      "open_access_status": "green",
-      "indexed_versions": [],
-      "openalex_citations": 0,
-      "created_date": "2026-12-04T00:00:00",
-      "updated_date": "2026-12-19T07:32:56.254426",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7242417921"
-      ]
-    },
-    {
       "publication_date": "2026-12-02",
       "title": "Treatment strategies and long-term outcomes in clinically significant SLE-associated autoimmune haemolytic anaemia",
       "status": "Journal article",
@@ -1476,7 +1482,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-12-12T00:00:00",
-      "updated_date": "2026-12-26T06:59:12.361373",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -1789,7 +1795,7 @@
       "indexed_versions": [],
       "openalex_citations": 1,
       "created_date": "2026-11-29T00:00:00",
-      "updated_date": "2026-12-22T07:20:16.147310",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -1819,7 +1825,7 @@
       "indexed_versions": [],
       "openalex_citations": 1,
       "created_date": "2026-11-29T00:00:00",
-      "updated_date": "2026-12-19T07:32:56.254426",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -1832,7 +1838,7 @@
       "publication_date": "2026-11-28",
       "title": "Backtracking in Graph Reflections and Maximal Inversion-Graph Classes",
       "status": "Preprint",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue": "Hexagon",
       "venue_type": "repository",
       "network_researchers": [
         "Andrés Aguilera"
@@ -1846,10 +1852,12 @@
       "url": "https://doi.org/10.5281/zenodo.24637876",
       "openalex_id": "https://openalex.org/W7240557772",
       "open_access_status": "green",
-      "indexed_versions": [],
+      "indexed_versions": [
+        "submittedVersion"
+      ],
       "openalex_citations": 0,
       "created_date": "2026-11-29T00:00:00",
-      "updated_date": "2026-12-19T07:32:56.254426",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -1890,6 +1898,39 @@
     },
     {
       "publication_date": "2026-11-27",
+      "title": "Distinct SMARCAD1 domains enable R-loop binding and facilitate R-loop-associated conflict resolution at active replication forks",
+      "status": "Journal article",
+      "venue": "Nature Communications",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.1038/s41467-026-79364-1",
+      "pmid": "",
+      "url": "https://doi.org/10.1038/s41467-026-79364-1",
+      "openalex_id": "https://openalex.org/W4402715483",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 3,
+      "created_date": "2024-09-22T00:00:00",
+      "updated_date": "2026-12-28T06:48:21.621702",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W4402715483"
+      ]
+    },
+    {
+      "publication_date": "2026-11-27",
       "title": "Nuclear mechanical collapse of Purkinje neurons in Ataxia-telangiectasia.",
       "status": "Article",
       "venue": "Figshare",
@@ -1916,39 +1957,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7240264941"
-      ]
-    },
-    {
-      "publication_date": "2026-11-27",
-      "title": "Distinct SMARCAD1 domains enable R-loop binding and facilitate R-loop-associated conflict resolution at active replication forks",
-      "status": "Journal article",
-      "venue": "Nature Communications",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "doi": "https://doi.org/10.1038/s41467-026-79364-1",
-      "pmid": "",
-      "url": "https://doi.org/10.1038/s41467-026-79364-1",
-      "openalex_id": "https://openalex.org/W4402715483",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 3,
-      "created_date": "2024-09-22T00:00:00",
-      "updated_date": "2026-12-16T07:09:27.436939",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W4402715483"
       ]
     },
     {
@@ -4129,7 +4137,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-10-20T00:00:00",
-      "updated_date": "2026-12-26T06:59:12.361373",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Conference Abstract"
@@ -4164,7 +4172,7 @@
       ],
       "openalex_citations": 1,
       "created_date": "2026-10-20T00:00:00",
-      "updated_date": "2026-12-17T07:06:39.104651",
+      "updated_date": "2026-12-28T06:48:21.621702",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -5898,6 +5906,38 @@
     },
     {
       "publication_date": "2026-09-16",
+      "title": "eLife Assessment: A systematic interactome of Saccharomyces cerevisiae SET1C expands its functional landscape and identifies candidate regulatory connections",
+      "status": "Peer Review",
+      "venue": "eLife",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.7554/elife.109886.3.sa0",
+      "pmid": "",
+      "url": "https://doi.org/10.7554/elife.109886.3.sa0",
+      "openalex_id": "https://openalex.org/W7213319687",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-09-16T00:00:00",
+      "updated_date": "2026-12-28T06:48:21.621702",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Peer Review"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7213319687"
+      ]
+    },
+    {
+      "publication_date": "2026-09-16",
       "title": "Cohesin reshapes replication fork contacts to aid fork slowing and reversal",
       "status": "Journal article",
       "venue": "Nature",
@@ -5929,38 +5969,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7213433360"
-      ]
-    },
-    {
-      "publication_date": "2026-09-16",
-      "title": "eLife Assessment: A systematic interactome of Saccharomyces cerevisiae SET1C expands its functional landscape and identifies candidate regulatory connections",
-      "status": "Peer Review",
-      "venue": "eLife",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "doi": "https://doi.org/10.7554/elife.109886.3.sa0",
-      "pmid": "",
-      "url": "https://doi.org/10.7554/elife.109886.3.sa0",
-      "openalex_id": "https://openalex.org/W7213319687",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-09-16T00:00:00",
-      "updated_date": "2026-12-15T07:48:57.085620",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Peer Review"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7213319687"
       ]
     },
     {
@@ -6914,6 +6922,36 @@
     },
     {
       "publication_date": "2026-08-25",
+      "title": "Retraction Note: Functional kinomics establishes a critical node of volume-sensitive cation-Cl– cotransporter regulation in the mammalian brain",
+      "status": "Retraction",
+      "venue": "Scientific Reports",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Stephen J. Elledge"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1038/s41598-026-66445-w",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42642456",
+      "url": "https://doi.org/10.1038/s41598-026-66445-w",
+      "openalex_id": "https://openalex.org/W7204173106",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 1,
+      "created_date": "2026-08-26T00:00:00",
+      "updated_date": "2026-12-28T06:48:21.621702",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Retraction"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7204173106"
+      ]
+    },
+    {
+      "publication_date": "2026-08-25",
       "title": "Concurrent Stereotactic Radiotherapy and Immune Checkpoint Inhibitors for Multiple Brain Metastases in Non‐Small Cell Lung Cancer ‐ A Multi‐Center Retrospective Analysis",
       "status": "Journal article",
       "venue": "CNS Neuroscience & Therapeutics",
@@ -6940,36 +6978,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7204264956"
-      ]
-    },
-    {
-      "publication_date": "2026-08-25",
-      "title": "Retraction Note: Functional kinomics establishes a critical node of volume-sensitive cation-Cl– cotransporter regulation in the mammalian brain",
-      "status": "Retraction",
-      "venue": "Scientific Reports",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Stephen J. Elledge"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1038/s41598-026-66445-w",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42642456",
-      "url": "https://doi.org/10.1038/s41598-026-66445-w",
-      "openalex_id": "https://openalex.org/W7204173106",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-08-26T00:00:00",
-      "updated_date": "2026-12-19T07:32:56.254426",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Retraction"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7204173106"
       ]
     },
     {
@@ -8099,6 +8107,34 @@
     },
     {
       "publication_date": "2026-08-10",
+      "title": "Maintenance of nucleosome organization through replication and transcription counteracts aberrant coalescence of active chromatin. Frater et al., 2026",
+      "status": "Dataset",
+      "venue": "Mendeley Data",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Anja Groth"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.17632/gfndg4dyyp",
+      "pmid": "",
+      "url": "https://doi.org/10.17632/gfndg4dyyp",
+      "openalex_id": "https://openalex.org/W7154713739",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 0,
+      "created_date": "2026-04-18T00:00:00",
+      "updated_date": "2026-12-28T06:48:21.621702",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Dataset"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7154713739"
+      ]
+    },
+    {
+      "publication_date": "2026-08-10",
       "title": "Mechanistic diversity of clamp loading at small DNA gaps",
       "status": "Review",
       "venue": "Journal of Biological Chemistry",
@@ -8287,34 +8323,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7202382145"
-      ]
-    },
-    {
-      "publication_date": "2026-08-10",
-      "title": "Maintenance of nucleosome organization through replication and transcription counteracts aberrant coalescence of active chromatin. Frater et al., 2026",
-      "status": "Dataset",
-      "venue": "Mendeley Data",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Anja Groth"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.17632/gfndg4dyyp",
-      "pmid": "",
-      "url": "https://doi.org/10.17632/gfndg4dyyp",
-      "openalex_id": "https://openalex.org/W7154713739",
-      "open_access_status": "green",
-      "indexed_versions": [],
-      "openalex_citations": 0,
-      "created_date": "2026-04-18T00:00:00",
-      "updated_date": "2026-11-14T11:04:58.165337",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Dataset"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7154713739"
       ]
     },
     {
@@ -9686,6 +9694,38 @@
     },
     {
       "publication_date": "2026-07-10",
+      "title": "eLife Assessment: PCNA-Polκ-Polδ/USP18 axes stabilize replication fork and restart to reduce cisplatin cytotoxicity",
+      "status": "Peer Review",
+      "venue": "eLife",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.7554/elife.112155.1.sa4",
+      "pmid": "",
+      "url": "https://doi.org/10.7554/elife.112155.1.sa4",
+      "openalex_id": "https://openalex.org/W7167930190",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-07-11T00:00:00",
+      "updated_date": "2026-12-28T06:48:21.621702",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Peer Review"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7167930190"
+      ]
+    },
+    {
+      "publication_date": "2026-07-10",
       "title": "Non-canonical ATR signalling via NBS1 phosphorylation propagates fork slowing from stressed to unperturbed nuclear regions",
       "status": "Preprint",
       "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
@@ -9717,38 +9757,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7167891590"
-      ]
-    },
-    {
-      "publication_date": "2026-07-10",
-      "title": "eLife Assessment: PCNA-Polκ-Polδ/USP18 axes stabilize replication fork and restart to reduce cisplatin cytotoxicity",
-      "status": "Peer Review",
-      "venue": "eLife",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "doi": "https://doi.org/10.7554/elife.112155.1.sa4",
-      "pmid": "",
-      "url": "https://doi.org/10.7554/elife.112155.1.sa4",
-      "openalex_id": "https://openalex.org/W7167930190",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-07-11T00:00:00",
-      "updated_date": "2026-12-14T07:07:11.269271",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Peer Review"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7167930190"
       ]
     },
     {
