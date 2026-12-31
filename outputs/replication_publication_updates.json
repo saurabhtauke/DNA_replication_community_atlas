@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-30",
-    "last_successful_check_date": "2026-12-30",
-    "window_start": "2026-06-23",
-    "window_end": "2026-12-30",
+    "generated_at": "2026-12-31",
+    "last_successful_check_date": "2026-12-31",
+    "window_start": "2026-06-24",
+    "window_end": "2026-12-31",
     "source": "OpenAlex API",
     "retrieval_mode": "live API; all numbered pages; no cached fallback",
     "inclusion_rule": "All indexed works coauthored by roster author IDs within the date window; no title/topic keyword exclusions",
@@ -13,6 +13,231 @@
     "status_method": "OpenAlex work type plus submittedVersion, acceptedVersion, and publishedVersion location metadata"
   },
   "updates": [
+    {
+      "publication_date": "2026-12-30",
+      "title": "SMC5/6 safeguards chromatin compartments and TAD boundaries for genome stability",
+      "status": "Journal article",
+      "venue": "Nature Communications",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Dana Branzei"
+      ],
+      "senior_or_last_network_researchers": [
+        "Dana Branzei"
+      ],
+      "corresponding_network_researchers": [
+        "Dana Branzei"
+      ],
+      "doi": "https://doi.org/10.1038/s41467-026-79493-7",
+      "pmid": "",
+      "url": "https://doi.org/10.1038/s41467-026-79493-7",
+      "openalex_id": "https://openalex.org/W7236715162",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 3,
+      "created_date": "2026-11-20T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7236715162"
+      ]
+    },
+    {
+      "publication_date": "2026-12-30",
+      "title": "Human EXO1 facilitates APE2-mediated processing of single-strand breaks at genome-embedded ribonucleotides",
+      "status": "Journal article",
+      "venue": "Nature Communications",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Tom Deegan"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1038/s41467-026-80546-0",
+      "pmid": "",
+      "url": "https://doi.org/10.1038/s41467-026-80546-0",
+      "openalex_id": "https://openalex.org/W7253261590",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-21T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7253261590"
+      ]
+    },
+    {
+      "publication_date": "2026-12-30",
+      "title": "High sequence-resolution mapping of novel ARID1A interactions using peptide arrays",
+      "status": "Journal article",
+      "venue": "BMC Biology",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Jessica A. Downs"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1186/s12915-026-02817-y",
+      "pmid": "",
+      "url": "https://doi.org/10.1186/s12915-026-02817-y",
+      "openalex_id": "https://openalex.org/W7138933256",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-03-20T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7138933256"
+      ]
+    },
+    {
+      "publication_date": "2026-12-30",
+      "title": "Evolution of origin sequence and recognition for licensing of eukaryotic DNA replication",
+      "status": "Journal article",
+      "venue": "Nature Communications",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Bruce Stillman"
+      ],
+      "senior_or_last_network_researchers": [
+        "Bruce Stillman"
+      ],
+      "corresponding_network_researchers": [
+        "Bruce Stillman"
+      ],
+      "doi": "https://doi.org/10.1038/s41467-026-80203-6",
+      "pmid": "",
+      "url": "https://doi.org/10.1038/s41467-026-80203-6",
+      "openalex_id": "https://openalex.org/W7134969339",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 1,
+      "created_date": "2026-02-12T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7134969339"
+      ]
+    },
+    {
+      "publication_date": "2026-12-30",
+      "title": "Distinct SMARCAD1 domains enable R-loop binding and facilitate R-loop-associated conflict resolution at active replication forks",
+      "status": "Journal article",
+      "venue": "Nature Communications",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.1038/s41467-026-79364-1",
+      "pmid": "",
+      "url": "https://doi.org/10.1038/s41467-026-79364-1",
+      "openalex_id": "https://openalex.org/W4402715483",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 3,
+      "created_date": "2024-09-22T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W4402715483"
+      ]
+    },
+    {
+      "publication_date": "2026-12-30",
+      "title": "Direct visualisation of post-replication gap formation at the bacterial RRS",
+      "status": "Journal article",
+      "venue": "Nature Communications",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Jacob S. Lewis",
+        "Lisanne Spenkelink"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1038/s41467-026-80596-4",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42367906",
+      "url": "https://doi.org/10.1038/s41467-026-80596-4",
+      "openalex_id": "https://openalex.org/W7165037367",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-06-18T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7165037367"
+      ]
+    },
+    {
+      "publication_date": "2026-12-30",
+      "title": "Co-deficiency of RECQL1 and BLM causes replication stress associated with DNA damage and cohesion loss",
+      "status": "Journal article",
+      "venue": "Nature Communications",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Dana Branzei"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1038/s41467-026-79297-9",
+      "pmid": "",
+      "url": "https://doi.org/10.1038/s41467-026-79297-9",
+      "openalex_id": "https://openalex.org/W7234405769",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-11-17T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7234405769"
+      ]
+    },
     {
       "publication_date": "2026-12-29",
       "title": "Polynucleotide phosphorylase stops replication restart by degrading the RNA within R-loops during replication–transcription conflicts",
@@ -29,7 +254,7 @@
         "Houra Merrikh"
       ],
       "doi": "https://doi.org/10.1073/pnas.2619419124",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42282849",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/43253385",
       "url": "https://doi.org/10.1073/pnas.2619419124",
       "openalex_id": "https://openalex.org/W7163359425",
       "open_access_status": "hybrid",
@@ -39,7 +264,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-06-04T00:00:00",
-      "updated_date": "2026-12-30T07:25:40.243907",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -69,9 +294,9 @@
       "indexed_versions": [
         "submittedVersion"
       ],
-      "openalex_citations": 0,
+      "openalex_citations": 1,
       "created_date": "2026-12-30T00:00:00",
-      "updated_date": "2026-12-30T07:25:40.243907",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -101,9 +326,9 @@
       "indexed_versions": [
         "submittedVersion"
       ],
-      "openalex_citations": 0,
+      "openalex_citations": 1,
       "created_date": "2026-12-30T00:00:00",
-      "updated_date": "2026-12-30T07:25:40.243907",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -135,7 +360,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-12-30T00:00:00",
-      "updated_date": "2026-12-30T07:25:40.243907",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -167,7 +392,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-12-30T00:00:00",
-      "updated_date": "2026-12-30T07:25:40.243907",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -274,6 +499,40 @@
     },
     {
       "publication_date": "2026-12-23",
+      "title": "Active DNA demethylation upon pluripotency exit is affected by chromatin context and maintains 5fC/5caC symmetry at CpG-dyads",
+      "status": "Preprint",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Primo Schär"
+      ],
+      "senior_or_last_network_researchers": [
+        "Primo Schär"
+      ],
+      "corresponding_network_researchers": [
+        "Primo Schär"
+      ],
+      "doi": "https://doi.org/10.64898/2026.12.22.776044",
+      "pmid": "",
+      "url": "https://doi.org/10.64898/2026.12.22.776044",
+      "openalex_id": "https://openalex.org/W7255267567",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-31T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7255267567"
+      ]
+    },
+    {
+      "publication_date": "2026-12-23",
       "title": "pombe_replication: analysis and figure scripts for single-molecule mapping of replication dynamics in fission yeast",
       "status": "Software",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -300,6 +559,36 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7254151876"
+      ]
+    },
+    {
+      "publication_date": "2026-12-22",
+      "title": "From Frankl's conjecture to strict majorities and weighted rigidity",
+      "status": "Preprint",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [
+        "Andrés Aguilera"
+      ],
+      "doi": "https://doi.org/10.5281/zenodo.25533531",
+      "pmid": "",
+      "url": "https://doi.org/10.5281/zenodo.25533531",
+      "openalex_id": "https://openalex.org/W7253986140",
+      "open_access_status": "green",
+      "indexed_versions": [],
+      "openalex_citations": 1,
+      "created_date": "2026-12-23T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7253986140"
       ]
     },
     {
@@ -361,36 +650,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7253978397"
-      ]
-    },
-    {
-      "publication_date": "2026-12-22",
-      "title": "From Frankl's conjecture to strict majorities and weighted rigidity",
-      "status": "Preprint",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "doi": "https://doi.org/10.5281/zenodo.25533531",
-      "pmid": "",
-      "url": "https://doi.org/10.5281/zenodo.25533531",
-      "openalex_id": "https://openalex.org/W7253986140",
-      "open_access_status": "green",
-      "indexed_versions": [],
-      "openalex_citations": 0,
-      "created_date": "2026-12-23T00:00:00",
-      "updated_date": "2026-12-28T06:48:21.621702",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7253986140"
       ]
     },
     {
@@ -510,7 +769,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-12-22T00:00:00",
-      "updated_date": "2026-12-25T07:10:31.123549",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -616,65 +875,95 @@
       ]
     },
     {
-      "publication_date": "2026-12-20",
-      "title": "Human EXO1 facilitates APE2-mediated processing of single-strand breaks at genome-embedded ribonucleotides",
-      "status": "Journal article",
-      "venue": "Nature Communications",
-      "venue_type": "journal",
+      "publication_date": "2026-12-18",
+      "title": "The BRCA2 Tower domain is a nucleation scaffold for RAD51 filament assembly on dsDNA",
+      "status": "Preprint",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue_type": "repository",
       "network_researchers": [
-        "Tom Deegan"
+        "Luca Pellegrini"
       ],
-      "senior_or_last_network_researchers": [],
+      "senior_or_last_network_researchers": [
+        "Luca Pellegrini"
+      ],
       "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1038/s41467-026-80546-0",
+      "doi": "https://doi.org/10.64898/2026.12.17.774790",
       "pmid": "",
-      "url": "https://doi.org/10.1038/s41467-026-80546-0",
-      "openalex_id": "https://openalex.org/W7253261590",
-      "open_access_status": "gold",
+      "url": "https://doi.org/10.64898/2026.12.17.774790",
+      "openalex_id": "https://openalex.org/W7253040333",
+      "open_access_status": "green",
       "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-12-21T00:00:00",
-      "updated_date": "2026-12-24T06:58:32.768515",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7253261590"
-      ]
-    },
-    {
-      "publication_date": "2026-12-20",
-      "title": "Direct visualisation of post-replication gap formation at the bacterial RRS",
-      "status": "Journal article",
-      "venue": "Nature Communications",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Jacob S. Lewis",
-        "Lisanne Spenkelink"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1038/s41467-026-80596-4",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42367906",
-      "url": "https://doi.org/10.1038/s41467-026-80596-4",
-      "openalex_id": "https://openalex.org/W7165037367",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
         "submittedVersion"
       ],
       "openalex_citations": 0,
-      "created_date": "2026-06-18T00:00:00",
-      "updated_date": "2026-12-24T06:58:32.768515",
+      "created_date": "2026-12-20T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
-        "Journal article"
+        "Preprint"
       ],
       "related_openalex_records": [
-        "https://openalex.org/W7165037367"
+        "https://openalex.org/W7253040333"
+      ]
+    },
+    {
+      "publication_date": "2026-12-18",
+      "title": "Revealing the hidden proteome with AlphaNovo",
+      "status": "Preprint",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Stephen J. Elledge"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.64898/2026.12.17.774742",
+      "pmid": "",
+      "url": "https://doi.org/10.64898/2026.12.17.774742",
+      "openalex_id": "https://openalex.org/W7253014904",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-20T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7253014904"
+      ]
+    },
+    {
+      "publication_date": "2026-12-18",
+      "title": "Partitioning of ATR activation platforms governs ATR inhibitor response",
+      "status": "Preprint",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "David Cortez"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.64898/2026.12.14.773102",
+      "pmid": "",
+      "url": "https://doi.org/10.64898/2026.12.14.773102",
+      "openalex_id": "https://openalex.org/W7252851548",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-19T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7252851548"
       ]
     },
     {
@@ -709,36 +998,6 @@
     },
     {
       "publication_date": "2026-12-18",
-      "title": "Revealing the hidden proteome with AlphaNovo",
-      "status": "Preprint",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Stephen J. Elledge"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.64898/2026.12.17.774742",
-      "pmid": "",
-      "url": "https://doi.org/10.64898/2026.12.17.774742",
-      "openalex_id": "https://openalex.org/W7253014904",
-      "open_access_status": "green",
-      "indexed_versions": [
-        "submittedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-12-20T00:00:00",
-      "updated_date": "2026-12-23T07:11:59.697180",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7253014904"
-      ]
-    },
-    {
-      "publication_date": "2026-12-18",
       "title": "Dataset related to the manuscript titled \"Nanalogue-chat: executable natural-language specifications for genomics analysis\"",
       "status": "Dataset",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -765,70 +1024,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7253851003"
-      ]
-    },
-    {
-      "publication_date": "2026-12-18",
-      "title": "The BRCA2 Tower domain is a nucleation scaffold for RAD51 filament assembly on dsDNA",
-      "status": "Preprint",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Luca Pellegrini"
-      ],
-      "senior_or_last_network_researchers": [
-        "Luca Pellegrini"
-      ],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.64898/2026.12.17.774790",
-      "pmid": "",
-      "url": "https://doi.org/10.64898/2026.12.17.774790",
-      "openalex_id": "https://openalex.org/W7253040333",
-      "open_access_status": "green",
-      "indexed_versions": [
-        "submittedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-12-20T00:00:00",
-      "updated_date": "2026-12-22T07:20:16.147310",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7253040333"
-      ]
-    },
-    {
-      "publication_date": "2026-12-18",
-      "title": "Partitioning of ATR activation platforms governs ATR inhibitor response",
-      "status": "Preprint",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "David Cortez"
-      ],
-      "senior_or_last_network_researchers": [
-        "David Cortez"
-      ],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.64898/2026.12.14.773102",
-      "pmid": "",
-      "url": "https://doi.org/10.64898/2026.12.14.773102",
-      "openalex_id": "https://openalex.org/W7252851548",
-      "open_access_status": "green",
-      "indexed_versions": [
-        "submittedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-12-19T00:00:00",
-      "updated_date": "2026-12-22T07:20:16.147310",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7252851548"
       ]
     },
     {
@@ -895,6 +1090,41 @@
     },
     {
       "publication_date": "2026-12-17",
+      "title": "Single-molecule visualization of transcription-replication conflicts reveals multiple orientation-dependent stalling and recovery pathways",
+      "status": "Preprint",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "venue_type": "repository",
+      "network_researchers": [
+        "Karl E. Duderstadt",
+        "Samir M. Hamdan"
+      ],
+      "senior_or_last_network_researchers": [
+        "Karl E. Duderstadt"
+      ],
+      "corresponding_network_researchers": [
+        "Karl E. Duderstadt"
+      ],
+      "doi": "https://doi.org/10.64898/2026.12.16.774517",
+      "pmid": "",
+      "url": "https://doi.org/10.64898/2026.12.16.774517",
+      "openalex_id": "https://openalex.org/W7252743880",
+      "open_access_status": "green",
+      "indexed_versions": [
+        "submittedVersion"
+      ],
+      "openalex_citations": 0,
+      "created_date": "2026-12-18T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Preprint"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7252743880"
+      ]
+    },
+    {
+      "publication_date": "2026-12-17",
       "title": "Multilayered control of chromosomal assembly of the meiotic DNA break machinery",
       "status": "Journal article",
       "venue": "Proceedings of the National Academy of Sciences",
@@ -957,41 +1187,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7221465765"
-      ]
-    },
-    {
-      "publication_date": "2026-12-17",
-      "title": "Single-molecule visualization of transcription-replication conflicts reveals multiple orientation-dependent stalling and recovery pathways",
-      "status": "Preprint",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "venue_type": "repository",
-      "network_researchers": [
-        "Karl E. Duderstadt",
-        "Samir M. Hamdan"
-      ],
-      "senior_or_last_network_researchers": [
-        "Karl E. Duderstadt"
-      ],
-      "corresponding_network_researchers": [
-        "Karl E. Duderstadt"
-      ],
-      "doi": "https://doi.org/10.64898/2026.12.16.774517",
-      "pmid": "",
-      "url": "https://doi.org/10.64898/2026.12.16.774517",
-      "openalex_id": "https://openalex.org/W7252743880",
-      "open_access_status": "green",
-      "indexed_versions": [
-        "submittedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-12-18T00:00:00",
-      "updated_date": "2026-12-21T08:40:32.006807",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Preprint"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7252743880"
       ]
     },
     {
@@ -1393,9 +1588,9 @@
       "indexed_versions": [
         "submittedVersion"
       ],
-      "openalex_citations": 0,
+      "openalex_citations": 1,
       "created_date": "2026-12-06T00:00:00",
-      "updated_date": "2026-12-28T06:48:21.621702",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -1526,37 +1721,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7243216777"
-      ]
-    },
-    {
-      "publication_date": "2026-12-04",
-      "title": "High sequence-resolution mapping of novel ARID1A interactions using peptide arrays",
-      "status": "Journal article",
-      "venue": "BMC Biology",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Jessica A. Downs"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1186/s12915-026-02817-y",
-      "pmid": "",
-      "url": "https://doi.org/10.1186/s12915-026-02817-y",
-      "openalex_id": "https://openalex.org/W7138933256",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-03-20T00:00:00",
-      "updated_date": "2026-12-08T11:01:30.141942",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7138933256"
       ]
     },
     {
@@ -1874,41 +2038,6 @@
     },
     {
       "publication_date": "2026-11-30",
-      "title": "Evolution of origin sequence and recognition for licensing of eukaryotic DNA replication",
-      "status": "Journal article",
-      "venue": "Nature Communications",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Bruce Stillman"
-      ],
-      "senior_or_last_network_researchers": [
-        "Bruce Stillman"
-      ],
-      "corresponding_network_researchers": [
-        "Bruce Stillman"
-      ],
-      "doi": "https://doi.org/10.1038/s41467-026-80203-6",
-      "pmid": "",
-      "url": "https://doi.org/10.1038/s41467-026-80203-6",
-      "openalex_id": "https://openalex.org/W7134969339",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 1,
-      "created_date": "2026-02-12T00:00:00",
-      "updated_date": "2026-12-13T07:27:06.082647",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7134969339"
-      ]
-    },
-    {
-      "publication_date": "2026-11-30",
       "title": "Widefield 3D images of three fluorescently tagged chromosomal loci in Saccharomyces cerevisiae, with hand-placed annotations of every punctum",
       "status": "Dataset",
       "venue": "Repository / venue not resolved",
@@ -2057,39 +2186,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7240540022"
-      ]
-    },
-    {
-      "publication_date": "2026-11-27",
-      "title": "Distinct SMARCAD1 domains enable R-loop binding and facilitate R-loop-associated conflict resolution at active replication forks",
-      "status": "Journal article",
-      "venue": "Nature Communications",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [
-        "Andrés Aguilera"
-      ],
-      "doi": "https://doi.org/10.1038/s41467-026-79364-1",
-      "pmid": "",
-      "url": "https://doi.org/10.1038/s41467-026-79364-1",
-      "openalex_id": "https://openalex.org/W4402715483",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 3,
-      "created_date": "2024-09-22T00:00:00",
-      "updated_date": "2026-12-28T06:48:21.621702",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W4402715483"
       ]
     },
     {
@@ -2646,40 +2742,6 @@
       ]
     },
     {
-      "publication_date": "2026-11-20",
-      "title": "SMC5/6 safeguards chromatin compartments and TAD boundaries for genome stability",
-      "status": "Journal article",
-      "venue": "Nature Communications",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Dana Branzei"
-      ],
-      "senior_or_last_network_researchers": [
-        "Dana Branzei"
-      ],
-      "corresponding_network_researchers": [
-        "Dana Branzei"
-      ],
-      "doi": "https://doi.org/10.1038/s41467-026-79493-7",
-      "pmid": "",
-      "url": "https://doi.org/10.1038/s41467-026-79493-7",
-      "openalex_id": "https://openalex.org/W7236715162",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 1,
-      "created_date": "2026-11-20T00:00:00",
-      "updated_date": "2026-12-16T07:09:27.436939",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7236715162"
-      ]
-    },
-    {
       "publication_date": "2026-11-19",
       "title": "YAP1-induced super-enhancer rewiring mediates gene–environment-driven malignant reprogramming and metastatic ecosystem formation in head and neck cancer",
       "status": "Preprint",
@@ -2864,36 +2926,6 @@
       ]
     },
     {
-      "publication_date": "2026-11-16",
-      "title": "Co-deficiency of RECQL1 and BLM causes replication stress associated with DNA damage and cohesion loss",
-      "status": "Journal article",
-      "venue": "Nature Communications",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Dana Branzei"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1038/s41467-026-79297-9",
-      "pmid": "",
-      "url": "https://doi.org/10.1038/s41467-026-79297-9",
-      "openalex_id": "https://openalex.org/W7234405769",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 0,
-      "created_date": "2026-11-17T00:00:00",
-      "updated_date": "2026-12-17T07:06:39.104651",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7234405769"
-      ]
-    },
-    {
       "publication_date": "2026-11-13",
       "title": "Humanized yeast ORC drives R-loop dependent transcription-replication conflicts and global gene dysregulation",
       "status": "Journal article",
@@ -3020,6 +3052,36 @@
     },
     {
       "publication_date": "2026-11-11",
+      "title": "Human replisomes direct a dedicated leading-strand primase for fork restart",
+      "status": "Journal article",
+      "venue": "Nature",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Joseph T. P. Yeeles"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1038/s41586-026-11204-0",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/43015477",
+      "url": "https://doi.org/10.1038/s41586-026-11204-0",
+      "openalex_id": "https://openalex.org/W7225796399",
+      "open_access_status": "hybrid",
+      "indexed_versions": [
+        "publishedVersion"
+      ],
+      "openalex_citations": 3,
+      "created_date": "2026-11-12T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7225796399"
+      ]
+    },
+    {
+      "publication_date": "2026-11-11",
       "title": "The molecular basis of replication fork restart via repriming by PRIMPOL",
       "status": "Journal article",
       "venue": "Nature",
@@ -3051,36 +3113,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7225832943"
-      ]
-    },
-    {
-      "publication_date": "2026-11-11",
-      "title": "Human replisomes direct a dedicated leading-strand primase for fork restart",
-      "status": "Journal article",
-      "venue": "Nature",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Joseph T. P. Yeeles"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1038/s41586-026-11204-0",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/43015477",
-      "url": "https://doi.org/10.1038/s41586-026-11204-0",
-      "openalex_id": "https://openalex.org/W7225796399",
-      "open_access_status": "hybrid",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 3,
-      "created_date": "2026-11-12T00:00:00",
-      "updated_date": "2026-12-30T07:25:40.243907",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7225796399"
       ]
     },
     {
@@ -4395,9 +4427,9 @@
       "indexed_versions": [
         "submittedVersion"
       ],
-      "openalex_citations": 0,
+      "openalex_citations": 1,
       "created_date": "2026-10-19T00:00:00",
-      "updated_date": "2026-12-10T08:27:13.731797",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -4460,9 +4492,9 @@
         "publishedVersion",
         "submittedVersion"
       ],
-      "openalex_citations": 0,
+      "openalex_citations": 1,
       "created_date": "2026-10-16T00:00:00",
-      "updated_date": "2026-12-11T08:11:17.765722",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -4692,6 +4724,37 @@
     },
     {
       "publication_date": "2026-10-08",
+      "title": "Mechanistic insights into chromatin modulation by the “orphan” remodeler ATRX",
+      "status": "Journal article",
+      "venue": "Molecular Cell",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Yuanliang Zhai"
+      ],
+      "senior_or_last_network_researchers": [],
+      "corresponding_network_researchers": [],
+      "doi": "https://doi.org/10.1016/j.molcel.2026.09.013",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42849442",
+      "url": "https://doi.org/10.1016/j.molcel.2026.09.013",
+      "openalex_id": "https://openalex.org/W7220986047",
+      "open_access_status": "hybrid",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 3,
+      "created_date": "2026-10-09T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7220986047"
+      ]
+    },
+    {
+      "publication_date": "2026-10-08",
       "title": "Integrating Fragment Screening and Covalent Chemistry to Drug DNA-Binding Proteins: RAD52 as a Case Study",
       "status": "Journal article",
       "venue": "Journal of the American Chemical Society",
@@ -4719,37 +4782,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7170184841"
-      ]
-    },
-    {
-      "publication_date": "2026-10-08",
-      "title": "Mechanistic insights into chromatin modulation by the “orphan” remodeler ATRX",
-      "status": "Journal article",
-      "venue": "Molecular Cell",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Yuanliang Zhai"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1016/j.molcel.2026.09.013",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42849442",
-      "url": "https://doi.org/10.1016/j.molcel.2026.09.013",
-      "openalex_id": "https://openalex.org/W7220986047",
-      "open_access_status": "hybrid",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 2,
-      "created_date": "2026-10-09T00:00:00",
-      "updated_date": "2026-12-26T06:59:12.361373",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7220986047"
       ]
     },
     {
@@ -4863,7 +4895,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-10-07T00:00:00",
-      "updated_date": "2026-12-30T07:25:40.243907",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Preprint"
@@ -5593,6 +5625,41 @@
     },
     {
       "publication_date": "2026-09-22",
+      "title": "Abasic site repair in APE1-deficient mouse embryonic stem cells: a matter for the MRN complex and ATM signaling",
+      "status": "Journal article",
+      "venue": "Nucleic Acids Research",
+      "venue_type": "journal",
+      "network_researchers": [
+        "Primo Schär"
+      ],
+      "senior_or_last_network_researchers": [
+        "Primo Schär"
+      ],
+      "corresponding_network_researchers": [
+        "Primo Schär"
+      ],
+      "doi": "https://doi.org/10.1093/nar/gkag921",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42779098",
+      "url": "https://doi.org/10.1093/nar/gkag921",
+      "openalex_id": "https://openalex.org/W7204133396",
+      "open_access_status": "gold",
+      "indexed_versions": [
+        "publishedVersion",
+        "submittedVersion"
+      ],
+      "openalex_citations": 2,
+      "created_date": "2026-08-25T00:00:00",
+      "updated_date": "2026-12-31T06:48:58.149507",
+      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
+      "related_statuses": [
+        "Journal article"
+      ],
+      "related_openalex_records": [
+        "https://openalex.org/W7204133396"
+      ]
+    },
+    {
+      "publication_date": "2026-09-22",
       "title": "Patient-derived separation-of-function mutations reveal specific role for BRCA1 coiled coil domain in genome stability",
       "status": "Journal article",
       "venue": "Nature Communications",
@@ -5715,41 +5782,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W7214019682"
-      ]
-    },
-    {
-      "publication_date": "2026-09-22",
-      "title": "Abasic site repair in APE1-deficient mouse embryonic stem cells: a matter for the MRN complex and ATM signaling",
-      "status": "Journal article",
-      "venue": "Nucleic Acids Research",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Primo Schär"
-      ],
-      "senior_or_last_network_researchers": [
-        "Primo Schär"
-      ],
-      "corresponding_network_researchers": [
-        "Primo Schär"
-      ],
-      "doi": "https://doi.org/10.1093/nar/gkag921",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42779098",
-      "url": "https://doi.org/10.1093/nar/gkag921",
-      "openalex_id": "https://openalex.org/W7204133396",
-      "open_access_status": "gold",
-      "indexed_versions": [
-        "publishedVersion",
-        "submittedVersion"
-      ],
-      "openalex_citations": 1,
-      "created_date": "2026-08-25T00:00:00",
-      "updated_date": "2026-12-20T07:20:27.704170",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7204133396"
       ]
     },
     {
@@ -7196,7 +7228,7 @@
       ],
       "openalex_citations": 7,
       "created_date": "2026-08-25T00:00:00",
-      "updated_date": "2026-12-30T07:25:40.243907",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -8755,7 +8787,7 @@
       ],
       "openalex_citations": 0,
       "created_date": "2026-06-26T00:00:00",
-      "updated_date": "2026-12-18T07:30:05.520858",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -8783,9 +8815,9 @@
       "indexed_versions": [
         "publishedVersion"
       ],
-      "openalex_citations": 1,
+      "openalex_citations": 2,
       "created_date": "2026-08-01T00:00:00",
-      "updated_date": "2026-12-21T08:40:32.006807",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
       "related_statuses": [
         "Journal article"
@@ -11063,36 +11095,6 @@
       ],
       "related_openalex_records": [
         "https://openalex.org/W4411800730"
-      ]
-    },
-    {
-      "publication_date": "2026-06-23",
-      "title": "Linker dependence of 1 O 2 generation by G4-binding tetra-imidazolium porphyrins",
-      "status": "Journal article",
-      "venue": "Organic & Biomolecular Chemistry",
-      "venue_type": "journal",
-      "network_researchers": [
-        "Hideo Masai"
-      ],
-      "senior_or_last_network_researchers": [],
-      "corresponding_network_researchers": [],
-      "doi": "https://doi.org/10.1039/d6ob00581k",
-      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42187111",
-      "url": "https://doi.org/10.1039/d6ob00581k",
-      "openalex_id": "https://openalex.org/W7160945090",
-      "open_access_status": "hybrid",
-      "indexed_versions": [
-        "publishedVersion"
-      ],
-      "openalex_citations": 1,
-      "created_date": "2026-05-13T00:00:00",
-      "updated_date": "2026-12-24T06:58:32.768515",
-      "source_note": "OpenAlex author-ID match; version/status inferred from OpenAlex work type and location versions",
-      "related_statuses": [
-        "Journal article"
-      ],
-      "related_openalex_records": [
-        "https://openalex.org/W7160945090"
       ]
     }
   ]
