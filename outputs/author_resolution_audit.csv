@@ -1,83 +1,83 @@
 confidence_score,expected_institution,matched,matched_institutions,openalex_id,person
 20.0,Crick,John F.X. Diffley,The Francis Crick Institute,A5029333589,John F. X. Diffley
-20.0,Rockefeller,Mike E. O’Donnell,Howard Hughes Medical Institute; Rockefeller University,A5051770888,Michael O'Donnell
+20.0,Rockefeller,Mike E. O’Donnell,Rockefeller University; Howard Hughes Medical Institute,A5051770888,Michael O'Donnell
 20.0,Cold Spring Harbor,Bruce Stillman,Cold Spring Harbor Laboratory,A5071437258,Bruce Stillman
-20.0,MIT,Stephen P. Bell,Howard Hughes Medical Institute; Massachusetts Institute of Technology,A5023161002,Stephen P. Bell
-20.0,Harvard,Johannes C. Walter,Howard Hughes Medical Institute; Harvard University,A5080203458,Johannes C. Walter
-20.0,Dundee,Karim P. M. Labib,University of Dundee; Cancer Research UK; Cancer Research UK Manchester Institute; The Christie NHS Foundation Trust,A5073735040,Karim Labib
+20.0,MIT,Stephen P. Bell,Massachusetts Institute of Technology; Howard Hughes Medical Institute,A5023161002,Stephen P. Bell
+20.0,Harvard,Johannes C. Walter,Harvard University; Howard Hughes Medical Institute,A5080203458,Johannes C. Walter
+20.0,Dundee,Karim P. M. Labib,University of Dundee; Cancer Research UK Manchester Institute; Cancer Research UK; The Christie NHS Foundation Trust,A5073735040,Karim Labib
 20.0,Crick,Alessandro Costa,The Francis Crick Institute,A5082896494,Alessandro Costa
-20.0,Vanderbilt,David Cortez,Vanderbilt University; Vanderbilt-Ingram Cancer Center; Vanderbilt University Medical Center,A5100675679,David Cortez
+20.0,Vanderbilt,David Cortez,Vanderbilt University; Vanderbilt-Ingram Cancer Center,A5100675679,David Cortez
 20.0,Johns Hopkins,James M. Berger,Johns Hopkins University; Johns Hopkins Medicine; Sidney Kimmel Comprehensive Cancer Center,A5039868655,James M. Berger
 20.0,San Diego Biomedical,David M. Gilbert,San Diego Biomedical Research Institute,A5020541064,David M. Gilbert
-20.0,Dundee,J. Julian Blow,University of East Anglia; University of Dundee; Norwich Research Park,A5017566265,Julian J. Blow
-20.0,Copenhagen,Anja Groth,University of Copenhagen; Novo Nordisk Foundation; Danish Cancer Society,A5076432360,Anja Groth
-20.0,Geneva,Thanos D. Halazonetis,University of Geneva; University of Bern; University Hospital of Bern,A5019478811,Thanos D. Halazonetis
-20.0,Lunenfeld,Daniel Durocher,Mount Sinai Hospital; University of Toronto; Lunenfeld-Tanenbaum Research Institute; Sinai Health System,A5064296240,Daniel Durocher
-20.0,CNIO,Óscar Fernández-Capetillo,Science for Life Laboratory; Instituto de Salud Carlos III; Karolinska Institutet; Biomedical Research Networking Center on Neurodegenerative Diseases; Spanish National Cancer Research Centre,A5010644833,Oscar Fernandez-Capetillo
+20.0,Dundee,J. Julian Blow,University of Dundee; University of East Anglia; Norwich Research Park,A5017566265,Julian J. Blow
+20.0,Copenhagen,Anja Groth,University of Copenhagen; Danish Cancer Society; Novo Nordisk Foundation,A5076432360,Anja Groth
+20.0,Geneva,Thanos D. Halazonetis,University of Bern; University Hospital of Bern; University of Geneva,A5019478811,Thanos D. Halazonetis
+20.0,Lunenfeld,Daniel Durocher,Lunenfeld-Tanenbaum Research Institute; University of Toronto; Mount Sinai Hospital; Sinai Health System,A5064296240,Daniel Durocher
+20.0,CNIO,Óscar Fernández-Capetillo,Spanish National Cancer Research Centre; Karolinska Institutet; Science for Life Laboratory; Instituto de Salud Carlos III; Biomedical Research Networking Center on Neurodegenerative Diseases,A5010644833,Oscar Fernandez-Capetillo
 20.0,Zurich,Massimo Lopes,University of Zurich,A5019206750,Massimo Lopes
-20.0,IFOM,Dana Branzei,IFOM; Italian Association for Cancer Research; Istituto di Genetica Molecolare; National Research Council; University of Duisburg-Essen,A5040416077,Dana Branzei
-20.0,Sloan Kettering,Xiaolan Zhao,South China Agricultural University; Jiangxi University of Traditional Chinese Medicine; Memorial Sloan Kettering Cancer Center; Sun Yat-sen University,A5033457775,Xiaolan Zhao
-20.0,Massachusetts General,Lee Zou,Harvard University; Duke University; Massachusetts General Hospital; Duke Medical Center; Mass General Brigham,A5026961383,Lee Zou
-20.0,Max Planck,Karl E. Duderstadt,Max Planck Institute of Biochemistry; Technical University of Munich,A5036678986,Karl E. Duderstadt
-20.0,Delft,Nynke H. Dekker,University of Oxford; Delft University of Technology,A5066937642,Nynke H. Dekker
+20.0,IFOM,Dana Branzei,IFOM; University of Duisburg-Essen; Istituto di Genetica Molecolare; National Research Council; Italian Association for Cancer Research,A5040416077,Dana Branzei
+20.0,Sloan Kettering,Xiaolan Zhao,Memorial Sloan Kettering Cancer Center; South China Agricultural University; Jiangxi University of Traditional Chinese Medicine,A5033457775,Xiaolan Zhao
+20.0,Massachusetts General,Lee Zou,Duke University; Massachusetts General Hospital; Harvard University; Duke Medical Center,A5026961383,Lee Zou
+20.0,Max Planck,Karl E. Duderstadt,Technical University of Munich; Max Planck Institute of Biochemistry,A5036678986,Karl E. Duderstadt
+20.0,Delft,Nynke H. Dekker,Delft University of Technology; University of Oxford,A5066937642,Nynke H. Dekker
 20.0,Rockefeller,Shixin Liu,Rockefeller University,A5017517029,Shixin Liu
 20.0,Crick,Hasan Yardimci,Dokuz Eylül University; The Francis Crick Institute,A5044275356,Hasan Yardimci
-20.0,Wollongong,Antoine M. van Oijen,The University of Sydney; University of Wollongong,A5075591359,Antoine M. van Oijen
+20.0,Wollongong,Antoine M. van Oijen,University of Wollongong; The University of Sydney,A5075591359,Antoine M. van Oijen
 20.0,Columbia,Eric C. Greene,Columbia University Irving Medical Center,A5041677019,Eric C. Greene
-20.0,Iowa,Maria Spies,University of Northern Iowa; University of Iowa; University of Iowa Holden Comprehensive Cancer Center,A5048385334,Maria Spies
+20.0,Iowa,Maria Spies,University of Iowa; University of Iowa Holden Comprehensive Cancer Center; University of Northern Iowa,A5048385334,Maria Spies
 20.0,Sloan Kettering,Kenneth J. Marians,Memorial Sloan Kettering Cancer Center,A5068066930,Kenneth J. Marians
 20.0,UMass,Nick Rhind,University of Massachusetts Chan Medical School,A5004708181,Nicholas Rhind
-20.0,Earlham,Conrad A. Nieduszynski,University of East Anglia; Earlham Institute,A5034889937,Conrad A. Nieduszynski
-20.0,Montpellier,Philippe Pasero,Centre National de la Recherche Scientifique; Université de Montpellier; Institut de Génétique Humaine,A5020478312,Philippe Pasero
+20.0,Earlham,Conrad A. Nieduszynski,Earlham Institute; University of East Anglia,A5034889937,Conrad A. Nieduszynski
+20.0,Montpellier,Philippe Pasero,Centre National de la Recherche Scientifique; Institut de Génétique Humaine; Université de Montpellier,A5020478312,Philippe Pasero
 20.0,Montpellier,Étienne Schwob,Centre National de la Recherche Scientifique; Institut de Génétique Moléculaire de Montpellier,A5057900408,Etienne Schwob
-20.0,Montpellier,Domenico Maiorano,Centre National de la Recherche Scientifique; Institut de Génétique Humaine,A5017346800,Domenico Maiorano
+20.0,Montpellier,Domenico Maiorano,Institut de Génétique Humaine; Centre National de la Recherche Scientifique; Université de Montpellier,A5017346800,Domenico Maiorano
 20.0,CNIO,Juan Méndez,Spanish National Cancer Research Centre,A5046187780,Juan Mendez
-20.0,Imperial,Christian Speck,Hammersmith Hospital; MRC Laboratory of Medical Sciences; Imperial College London; Medical Research Council,A5026134956,Christian Speck
+20.0,Imperial,Christian Speck,Imperial College London; MRC Laboratory of Medical Sciences; Medical Research Council; Hammersmith Hospital,A5026134956,Christian Speck
 20.0,Cambridge,Luca Pellegrini,University of Cambridge,A5069207835,Luca Pellegrini
-20.0,Birmingham,Agnieszka Gambus,Cancer Research UK; Cancer Research UK Manchester Institute; The Christie NHS Foundation Trust; University of Birmingham,A5063537122,Agnieszka Gambus
+20.0,Birmingham,Agnieszka Gambus,University of Birmingham; Cancer Research UK; Cancer Research UK Manchester Institute; The Christie NHS Foundation Trust,A5063537122,Agnieszka Gambus
 20.0,Oxford,Madalena Tarsounas,University of Oxford,A5089197662,Madalena Tarsounas
 20.0,Toronto,Grant W. Brown,University of Toronto; Donnelly Centre for Cellular and Biomolecular Research,A5069152548,Grant W. Brown
 20.0,Columbia,Rodney J. Rothstein,Columbia University Irving Medical Center,A5028622476,Rodney Rothstein
-20.0,Lausanne,Susan M. Gasser,Tohoku University; ISREC Foundation,A5082924650,Susan M. Gasser
+20.0,Lausanne,Susan M. Gasser,ISREC Foundation; Tohoku University,A5082924650,Susan M. Gasser
 20.0,National Institute of Genetics,Hiroyuki Araki,National Institute of Genetics,A5003596342,Hiroyuki Araki
 20.0,Tokyo Metropolitan,Hisao Masai,Tokyo Metropolitan Institute of Medical Science,A5082081122,Hideo Masai
-20.0,Tokyo,Katsuhiko Shirahige,"Karolinska Institutet; Institute for Quantitative Biosciences, The University of Tokyo; The University of Tokyo",A5065556470,Katsuhiko Shirahige
-20.0,Columbia,Zhiguo Zhang,University of Science and Technology of China; Columbia University Irving Medical Center; Hefei Institutes of Physical Science; Institute of Urban Environment,A5100363356,Zhiguo Zhang
-20.0,Washington University,Peter Burgers,Washington University in St. Louis,A5071638186,Peter M. Burgers
+20.0,Tokyo,Katsuhiko Shirahige,"The University of Tokyo; Institute for Quantitative Biosciences, The University of Tokyo; Karolinska Institutet",A5065556470,Katsuhiko Shirahige
+20.0,Columbia,Zhiguo Zhang,Columbia University Irving Medical Center; University of Science and Technology of China; Hefei Institutes of Physical Science; Institute of Urban Environment,A5100363356,Zhiguo Zhang
+20.0,Washington University,Peter M. Burgers,Washington University in St. Louis,A5071638186,Peter M. Burgers
 20.0,Iowa,Marc S. Wold,University of Iowa,A5107498994,Marc S. Wold
 20.0,Duke,Lorena S. Beese,Duke Medical Center,A5064929293,Lorena S. Beese
 20.0,King Abdullah,Samir M. Hamdan,King Abdullah University of Science and Technology,A5073290089,Samir M. Hamdan
 20.0,Cornell,Marcus Bustamante Smolka,Cornell University,A5025725461,Marcus B. Smolka
 20.0,New York University,Duncan J. Smith,New York University,A5025846831,Duncan J. Smith
-20.0,Shenzhen,Xingzhi Xu,Shenzhen University; Chinese Academy of Sciences; Northwest Institute of Eco-Environment and Resources; University of Chinese Academy of Sciences,A5066312807,Xingzhi Xu
+20.0,Shenzhen,Xingzhi Xu,Shenzhen University; Shenzhen University Health Science Center; Chinese Academy of Sciences; Northwest Institute of Eco-Environment and Resources; University of Chinese Academy of Sciences,A5066312807,Xingzhi Xu
 20.0,Wollongong,Jacob S. Lewis,University of Wollongong; The Francis Crick Institute,A5073253236,Jacob S. Lewis
 20.0,Wollongong,Lisanne M. Spenkelink,University of Wollongong,A5039468934,Lisanne Spenkelink
-20.0,MRC Laboratory of Molecular Biology,Joseph T.P. Yeeles,MRC Laboratory of Molecular Biology; University of Cambridge; Medical Research Council,A5089523004,Joseph T. P. Yeeles
-20.0,Edinburgh,Tom D Deegan,Western General Hospital; Institute of Genetics and Cancer; MRC Human Genetics Unit; University of Edinburgh,A5079736311,Tom Deegan
-20.0,Bayreuth,Christoph Franz Kurat,University of Bayreuth; Ludwig-Maximilians-Universität München,A5022849727,Christoph F. Kurat
-20.0,Copenhagen,Niels Mailand,University of Copenhagen; Novo Nordisk Foundation; Danish Cancer Society,A5063679562,Niels Mailand
+20.0,MRC Laboratory of Molecular Biology,Joseph T.P. Yeeles,MRC Laboratory of Molecular Biology; Medical Research Council,A5089523004,Joseph T. P. Yeeles
+20.0,Edinburgh,Tom D Deegan,MRC Human Genetics Unit; University of Edinburgh; Institute of Genetics and Cancer; Western General Hospital,A5079736311,Tom Deegan
+20.0,Bayreuth,Christoph Franz Kurat,Ludwig-Maximilians-Universität München; University of Bayreuth,A5022849727,Christoph F. Kurat
+20.0,Copenhagen,Niels Mailand,University of Copenhagen,A5063679562,Niels Mailand
 20.0,Copenhagen,Claus Storgaard Sørensen,University of Copenhagen,A5031321141,Claus Storgaard Sørensen
 20.0,Copenhagen,Ian David Hickson,University of Copenhagen,A5085921889,Ian D. Hickson
-20.0,Hubrecht,Puck Knipscheer,Leiden University Medical Center; University Medical Center Utrecht; Oncode Institute; Hubrecht Institute for Developmental Biology and Stem Cell Research,A5081193364,Puck Knipscheer
-20.0,Institut Curie,Sarah Lambert,"Centre National de la Recherche Scientifique; Inserm; Université Paris Sciences et Lettres; Université Paris-Saclay; Intégrité du génome, ARN et cancer; Institut Curie",A5005900340,Sarah A. E. Lambert
-20.0,IFOM,Marco Foiani,National University of Singapore; University of Milan; IFOM; Italian Association for Cancer Research; Istituto di Genetica Molecolare; National Research Council; Cancer Science Institute of Singapore,A5035404530,Marco Foiani
+20.0,Hubrecht,Puck Knipscheer,Hubrecht Institute for Developmental Biology and Stem Cell Research; University Medical Center Utrecht; Oncode Institute; Leiden University Medical Center,A5081193364,Puck Knipscheer
+20.0,Institut Curie,Sarah Lambert,"Institut Curie; Centre National de la Recherche Scientifique; Intégrité du génome, ARN et cancer; Université Paris Sciences et Lettres; Université Paris-Saclay",A5005900340,Sarah A. E. Lambert
+20.0,IFOM,Marco Foiani,IFOM; Istituto di Genetica Molecolare; Italian Association for Cancer Research; National Research Council; University of Milan; National University of Singapore; Cancer Science Institute of Singapore,A5035404530,Marco Foiani
 20.0,Milan,Marco Muzi-Falconi,University of Milan,A5079441394,Marco Muzi-Falconi
-20.0,Seville,Andrés Aguilera,Consejo Superior de Investigaciones Científicas; Centro Andaluz de Biología Molecular y Medicina Regenerativa; Universidad de Sevilla; Universidad Pablo de Olavide,A5043281613,Andrés Aguilera
-20.0,Montpellier,Angelos Constantinou,Centre National de la Recherche Scientifique; Université de Montpellier; Institut de Génétique Humaine,A5070804836,Angelos Constantinou
+20.0,Seville,Andrés Aguilera,Universidad de Sevilla; Centro Andaluz de Biología Molecular y Medicina Regenerativa; Consejo Superior de Investigaciones Científicas; Universidad Pablo de Olavide,A5043281613,Andrés Aguilera
+20.0,Montpellier,Angelos Constantinou,Institut de Génétique Humaine; Centre National de la Recherche Scientifique; Université de Montpellier,A5070804836,Angelos Constantinou
 20.0,Oxford,Wojciech Niedźwiedź,Institute of Cancer Research,A5007992721,Wojciech Niedzwiedz
 20.0,Crick,Simon J. Boulton,The Francis Crick Institute; Artios Pharma Limited (United Kingdom),A5091323966,Simon J. Boulton
 20.0,Crick,Stephen Craig West,The Francis Crick Institute,A5054117046,Stephen C. West
 20.0,Cancer Research,Jessica A. Downs,Institute of Cancer Research,A5007478113,Jessica A. Downs
-20.0,Cambridge,Stephen P. Jackson,University of Cambridge; Cancer Research UK; The Gurdon Institute; Wellcome Trust,A5061795154,Steve P. Jackson
+20.0,Cambridge,Stephen P. Jackson,University of Cambridge; The Gurdon Institute; Wellcome Trust; Cancer Research UK,A5061795154,Steve P. Jackson
 20.0,Sussex,Keith W. Caldecott,University of Sussex,A5058322347,Keith W. Caldecott
 20.0,Oxford,Fumiko Esashi,University of Oxford,A5003311334,Fumiko Esashi
 20.0,Oxford,Matthew C. Whitby,University of Oxford,A5069254757,Matthew C. Whitby
-20.0,York,Peter McGlynn,University of Aberdeen; University of York,A5035913037,Peter McGlynn
+20.0,York,Peter McGlynn,University of York; University of Aberdeen,A5035913037,Peter McGlynn
 20.0,Newcastle,Heath D. Murray,Newcastle University,A5062912249,Heath Murray
 20.0,Oxford,Stephan Uphoff,University of Oxford,A5044137887,Stephan Uphoff
-20.0,Imperial,David Rueda,MRC Laboratory of Medical Sciences; Imperial College London; Medical Research Council,A5066163621,David Rueda
+20.0,Imperial,David Rueda,Imperial College London; MRC Laboratory of Medical Sciences; Medical Research Council,A5066163621,David Rueda
 20.0,California Davis,Stephen C. Kowalczykowski,"University of California, Davis",A5032365839,Stephen C. Kowalczykowski
-20.0,Duke,Sue Jinks-Robertson,Duke University; Duke Medical Center,A5006009524,Sue Jinks-Robertson
+20.0,Duke,Sue Jinks-Robertson,Duke Medical Center,A5006009524,Sue Jinks-Robertson
 20.0,Columbia,Lorraine S. Symington,Columbia University Irving Medical Center; Columbia University,A5056679981,Lorraine S. Symington
 20.0,Brandeis,James E. Haber,Brandeis University,A5048113506,James E. Haber
 20.0,California San Diego,Richard David Kolodner,University of California San Diego; University of California San Diego Medical Center,A5081915207,Richard D. Kolodner
@@ -85,21 +85,21 @@ confidence_score,expected_institution,matched,matched_institutions,openalex_id,p
 20.0,MIT,Graham Charles Walker,Massachusetts Institute of Technology,A5112719442,Graham C. Walker
 20.0,Brandeis,Susan T. Lovett,Brandeis University,A5055450661,Susan T. Lovett
 20.0,Vanderbilt,Houra Merrikh,Vanderbilt University; Vanderbilt University Medical Center,A5035459459,Houra Merrikh
-20.0,Washington University,Alessandro Vindigni,Centre National de la Recherche Scientifique; Washington University in St. Louis; Institut de Génétique Humaine; Alvin J. Siteman Cancer Center,A5102904208,Alessandro Vindigni
+20.0,Washington University,Alessandro Vindigni,Washington University in St. Louis; Alvin J. Siteman Cancer Center,A5102904208,Alessandro Vindigni
 20.0,Sloan Kettering,Maria Jasin,Memorial Sloan Kettering Cancer Center,A5089227056,Maria Jasin
 20.0,Rockefeller,Titia de Lange,Rockefeller University,A5065113600,Titia de Lange
 20.0,Sloan Kettering,Agnel J. Sfeir,Memorial Sloan Kettering Cancer Center,A5053124609,Agnel Sfeir
-20.0,Pennsylvania,Roger A. Greenberg,Abramson Cancer Center; University of Pennsylvania,A5076392308,Roger A. Greenberg
-20.0,Columbia,Alberto Ciccia,Columbia University Irving Medical Center; Herbert Irving Comprehensive Cancer Center; Columbia University,A5024098581,Alberto Ciccia
-20.0,Harvard,Stephen Joseph Elledge,Brigham and Women's Hospital; Howard Hughes Medical Institute; Harvard University,A5025914907,Stephen J. Elledge
-20.0,Hong Kong University of Science and Technology,Bik‐Kwoon Tye,Hong Kong University of Science and Technology; Cornell University,A5055181732,Bik-Kwoon Tye
+20.0,Pennsylvania,Roger A. Greenberg,University of Pennsylvania; Abramson Cancer Center,A5076392308,Roger A. Greenberg
+20.0,Columbia,Alberto Ciccia,Columbia University; Columbia University Irving Medical Center; Herbert Irving Comprehensive Cancer Center,A5024098581,Alberto Ciccia
+20.0,Harvard,Stephen Joseph Elledge,Howard Hughes Medical Institute; Harvard University; Brigham and Women's Hospital,A5025914907,Stephen J. Elledge
+20.0,Hong Kong University of Science and Technology,Bik‐Kwoon Tye,Cornell University; Hong Kong University of Science and Technology,A5055181732,Bik-Kwoon Tye
 20.0,Hong Kong University of Science and Technology,Yuanliang Zhai,Hong Kong University of Science and Technology,A5088620790,Yuanliang Zhai
-20.0,Van Andel,Huilin Li,Van Andel Institute; Sun Yat-sen University; Jilin University; Xinxiang Central Hospital; Henan Medical University,A5100330148,Huilin Li
+20.0,Van Andel,Huilin Li,Van Andel Institute; Sun Yat-sen University; Chengdu University of Traditional Chinese Medicine; Jilin University; Henan Medical University; Xinxiang Central Hospital,A5100330148,Huilin Li
 20.0,Kyushu,Tatsuro S. Takahashi,"Kyushu University; Quantum and Spacetime Research Institute, Kyushu University",A5043664303,Tatsuro S. Takahashi
-20.0,Osaka,Akira Shinohara,"Shenzhen University; Institute for Protein Research, The University of Osaka; The University of Osaka",A5114375350,Akira Shinohara
-20.0,St Vincent,Andrew J. Deans,The University of Melbourne; St Vincent's Hospital Melbourne; St Vincents Institute of Medical Research,A5062411430,Andrew J. Deans
+20.0,Osaka,Akira Shinohara,"The University of Osaka; Institute for Protein Research, The University of Osaka; Shenzhen University",A5114375350,Akira Shinohara
+20.0,St Vincent,Andrew J. Deans,St Vincents Institute of Medical Research; The University of Melbourne; St Vincent's Hospital Melbourne,A5062411430,Andrew J. Deans
 20.0,New South Wales,Ian Grainge,University of Newcastle Australia,A5017400423,Ian Grainge
-20.0,Molecular and Cell Biology,Uttam Surana,"Agency for Science, Technology and Research; National University of Singapore; Institute of Molecular and Cell Biology",A5035336152,Uttam Surana
+20.0,Molecular and Cell Biology,Uttam Surana,"Institute of Molecular and Cell Biology; Agency for Science, Technology and Research; National University of Singapore",A5035336152,Uttam Surana
 20.0,Basel,Primo Schär,University of Basel,A5008715067,Primo Schär
 20.0,Copenhagen,Thomas C. R. Miller,University of Copenhagen; Danish National Research Foundation,A5035239553,Thomas C. R. Miller
-20.0,Stanford,Gheorghe Chistol,Stanford Medicine; Stanford Cancer Institute; Stanford University,A5056925498,Gheorghe Chistol
+20.0,Stanford,Gheorghe Chistol,Stanford University; Stanford Medicine; Stanford Cancer Institute,A5056925498,Gheorghe Chistol
